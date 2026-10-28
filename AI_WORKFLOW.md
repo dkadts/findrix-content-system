@@ -4,6 +4,7 @@ This file is the model-neutral operating contract for the repository. Agent-spec
 
 ## Select the mode
 
+- System installation or handoff: use `skills/findrix-system-setup/SKILL.md`.
 - Long-form article: start with `skills/findrix-article-pipeline/SKILL.md`; it orchestrates the numbered article-stage skills in order.
 - Yosif LinkedIn content: use `skills/findrix-content-pipeline/SKILL.md`.
 - Service setup or diagnostics: use `skills/findrix-research-connectors/SKILL.md`.

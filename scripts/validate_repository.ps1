@@ -5,6 +5,10 @@ $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $required = @(
     'README.md', 'SETUP.md', 'AI_WORKFLOW.md', 'AGENTS.md', 'CLAUDE.md', 'GEMINI.md',
     '.env.example', '.gitignore', 'system/README.md',
+    'scripts/handoff_smoke_test.ps1',
+    'skills/findrix-system-setup/SKILL.md',
+    '.agents/skills/findrix-system-setup/SKILL.md',
+    '.claude/skills/findrix-system-setup/SKILL.md',
     'skills/findrix-article-01-research/SKILL.md',
     'skills/findrix-article-02-outline/SKILL.md',
     'skills/findrix-article-03-keywords/SKILL.md',
@@ -67,6 +71,17 @@ foreach ($service in @('NotebookLM', 'Ahrefs MCP', 'Notion MCP', 'Figma MCP', 'G
     if ($setupText -notmatch [regex]::Escape($service)) {
         $errors += "Missing service setup section: $service"
     }
+}
+
+$codexConfig = Get-Content -LiteralPath (Join-Path $root '.codex/config.toml') -Raw -Encoding UTF8
+foreach ($requiredConfig in @('[mcp_servers.ahrefs]', 'bearer_token_env_var = "AHREFS_MCP_TOKEN"', '[mcp_servers.notion]')) {
+    if ($codexConfig -notmatch [regex]::Escape($requiredConfig)) {
+        $errors += "Missing Codex MCP configuration: $requiredConfig"
+    }
+}
+
+if ($setupText -notmatch 'trusted project') {
+    $errors += 'SETUP.md must explain Codex project trust before MCP discovery.'
 }
 
 $pipelineText = Get-Content -LiteralPath (Join-Path $root 'skills/findrix-article-pipeline/SKILL.md') -Raw -Encoding UTF8

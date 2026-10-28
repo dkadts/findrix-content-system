@@ -4,6 +4,7 @@ Read `AI_WORKFLOW.md` before producing or changing content.
 
 ## Routing
 
+- Use `$findrix-system-setup` for first-time installation, teammate onboarding and handoff verification.
 - Use `$findrix-article-pipeline` for long-form articles.
 - Use `$findrix-content-pipeline` for Yosif LinkedIn posts and content grids.
 - Use `$findrix-research-connectors` for NotebookLM, Ahrefs, Notion or Figma setup and diagnostics.

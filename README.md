@@ -7,11 +7,13 @@
 1. Откройте клонированную папку проекта как корень workspace.
 2. Скопируйте `.env.example` в `.env` и добавьте только нужные локальные ключи.
 3. Подключите сервисы по [`SETUP.md`](SETUP.md).
+   Для автоматизированного onboarding попросите агента: `Используй findrix-system-setup`.
 4. Запустите проверку:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
 powershell -ExecutionPolicy Bypass -File scripts/validate_repository.ps1
+powershell -ExecutionPolicy Bypass -File scripts/handoff_smoke_test.ps1
 ```
 
 5. Запустите AI-агента из корня проекта:
@@ -20,7 +22,7 @@ powershell -ExecutionPolicy Bypass -File scripts/validate_repository.ps1
 powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent codex
 ```
 
-Для Claude Code замените `codex` на `claude`, для Gemini CLI — на `gemini`.
+При первом запуске Codex подтвердите доверие к клонированному репозиторию: только trusted project загружает `.codex/config.toml` и проектные MCP. Для Claude Code замените `codex` на `claude`, для Gemini CLI — на `gemini`.
 
 ## Как написать статью
 

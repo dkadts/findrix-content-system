@@ -2,9 +2,11 @@
 
 Все команды выполняются из корня клонированного репозитория. Секреты хранятся только локально.
 
+Если настройку выполняет AI-агент, начните с команды: `Используй findrix-system-setup и подготовь этот клон к работе`. Skill обязан остановиться на шагах project trust, OAuth и любой внешней записи.
+
 ## 1. Базовая настройка
 
-Нужно установить Git, Python 3.11+ и хотя бы один AI-клиент: Codex, Claude Code или Gemini CLI.
+Нужно установить Git, PowerShell 7, Python 3.11+ и хотя бы один AI-клиент: Codex, Claude Code или Gemini CLI.
 
 ```powershell
 Copy-Item .env.example .env
@@ -22,6 +24,8 @@ Codex автоматически читает `AGENTS.md`, `.agents/skills/` и 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent codex
 ```
+
+При первом запуске подтвердите доверие к репозиторию. Codex загружает проектный `.codex/config.toml` только для trusted projects. После подтверждения проверьте `/mcp`; должны появиться `ahrefs` и `notion`. Если список пуст, убедитесь, что открыт корень репозитория и trust был подтверждён.
 
 ### Claude Code
 
@@ -158,6 +162,7 @@ gh auth status
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/validate_repository.ps1
+powershell -ExecutionPolicy Bypass -File scripts/handoff_smoke_test.ps1
 ```
 
 Проверка должна завершиться без отсутствующих файлов, запрещённых tracked paths и невалидных skill manifests.

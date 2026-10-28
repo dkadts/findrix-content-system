@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ahrefs": {
+      "type": "http",
+      "url": "https://api.ahrefs.com/mcp/mcp?tools=keywords-explorer,serp-overview,content-helper",
+      "headers": {
+        "Authorization": "Bearer REPLACE_LOCALLY_DO_NOT_COMMIT"
+      }
+    },
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    }
+  }
+}

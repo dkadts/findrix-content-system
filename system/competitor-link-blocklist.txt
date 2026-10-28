@@ -1,0 +1,5 @@
+# One competitor domain per line. Public article content must not link to these domains.
+ahrefs.com
+peec.ai
+semrush.com
+scrunch.com

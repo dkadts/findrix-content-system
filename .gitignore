@@ -1,0 +1,39 @@
+# Secrets and local authentication
+.env
+.env.*
+!.env.example
+.mcp.json
+**/storage_state.json
+**/*auth*.json
+**/*cookies*.json
+.notebooklm/
+
+# Local runtimes and large models
+.tools/
+models/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Temporary and generated working files
+.tmp/
+.tmp-*/
+tmp/
+*.log
+*.bak
+*.tmp
+~$*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Agent-local state; keep only portable configuration
+.codex/*
+!.codex/config.toml
+.claude/settings.local.json
+.gemini/settings.json

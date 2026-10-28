@@ -1,0 +1,2094 @@
+{
+  "query_metadata": {
+    "article_title": "How to Fix Incorrect Information About Your Brand in AI Answers",
+    "slug": "fix-incorrect-ai-brand-information",
+    "market": "United States",
+    "country_code": "US",
+    "language": "English",
+    "collected": "2026-10-19",
+    "access_method": "Official Ahrefs MCP server (Ahrefs API v3 tools)",
+    "topic_package": "SMM/articles/topics/fix-incorrect-ai-brand-information.md",
+    "research_dossier": "SMM/articles/research/fix-incorrect-ai-brand-information/research-dossier.md",
+    "seeds": [
+      "incorrect AI brand information",
+      "wrong AI answers",
+      "incorrect information ChatGPT",
+      "correct information ChatGPT",
+      "AI hallucinations company",
+      "ChatGPT company information",
+      "fix AI hallucinations"
+    ],
+    "matching_terms_settings": {
+      "match_mode": "terms",
+      "terms_modes": [
+        "all",
+        "questions"
+      ],
+      "order_by": "volume:desc",
+      "limit_per_query": 200,
+      "selected_fields": [
+        "keyword",
+        "volume",
+        "global_volume",
+        "difficulty",
+        "traffic_potential",
+        "parent_topic",
+        "intents",
+        "serp_features"
+      ]
+    },
+    "metric_note": "Null values and zero values are preserved exactly as returned. Ahrefs Google search volume is not AI prompt demand."
+  },
+  "matching_terms": [
+    {
+      "query": {
+        "country": "US",
+        "keywords": "incorrect AI brand information",
+        "terms": "all",
+        "match_mode": "terms",
+        "limit": 100,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "fix incorrect brand information in ai chatbots",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "all",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "wrong AI answers"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "google ai answers wrong",
+            "volume": 350,
+            "global_volume": 400,
+            "difficulty": 32,
+            "traffic_potential": 100,
+            "parent_topic": "google ai answers wrong",
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": true,
+              "local": false
+            },
+            "serp_features": [
+              "ai_overview",
+              "ai_overview_sitelink",
+              "image_th",
+              "sitelink",
+              "question",
+              "news",
+              "video"
+            ]
+          },
+          {
+            "keyword": "google ai wrong answers",
+            "volume": 40,
+            "global_volume": 70,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": true,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "why does ai give wrong answers",
+            "volume": 30,
+            "global_volume": 40,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "ai giving wrong answers",
+            "volume": 30,
+            "global_volume": 60,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "google ai giving wrong answers",
+            "volume": 20,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": true,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "ai wrong answers",
+            "volume": 20,
+            "global_volume": 50,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "common reasons ai chatbot gives wrong answers",
+            "volume": 20,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "what percentage of ai answers are wrong",
+            "volume": 20,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "why is ai giving me wrong answers",
+            "volume": 10,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix wrong ai answers?",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how often are ai answers wrong",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "wrong ai answers",
+            "volume": 10,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix wrong ai answers about your business",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "does ai give wrong answers",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why generative ai gives wrong answers",
+            "volume": 10,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "wrong google ai answers",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how often does ai give wrong answers",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "examples of ai giving wrong answers",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "ai agent giving wrong answers",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "google ai gives wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "fixing ai wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "does google ai give wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "funny wrong ai answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does google ai give wrong answers",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why ai sometimes gives wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "google ai answers are wrong",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "google ai overview wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "questions that ai answers wrong",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "google ai wrong answers reddit",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does google ai always give wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "what does ai stand for wrong answers only",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why ai gives wrong answers",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "ai gives wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "ai overview wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why do ai assistants give wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does ai sometimes give wrong answers",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to make ai give wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "gemini ai wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "ai answers are wrong",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "meta ai wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "gauth ai giving wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "does ai give you wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "can ai give wrong answers",
+            "volume": 0,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "ai overview giving wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "common reasons ai gives wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does gauth ai get answers wrong",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does ai keep giving me wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "ai hallucinations confident wrong answers",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "all",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "incorrect information ChatGPT"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "chatgpt incorrect information",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "openai chatgpt may produce incorrect information",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "chatgpt giving incorrect information",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to correct incorrect information in chatgpt",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "does chatgpt give incorrect information",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "all",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "correct information ChatGPT"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "correct company information chatgpt",
+            "volume": 30,
+            "global_volume": 30,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": true,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to correct company information in chatgpt",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to correct incorrect information in chatgpt",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "does chatgpt give correct information",
+            "volume": 0,
+            "global_volume": 30,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "is chatgpt information correct",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "is the information on chatgpt correct",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "does chatgpt provide correct information",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "is chatgpt gives correct information",
+            "volume": 0,
+            "global_volume": 40,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "all",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "AI hallucinations company"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "how to stop ai hallucinations about my company",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": 13,
+            "traffic_potential": null,
+            "parent_topic": "what is ai hallucinations",
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "huge company model risk hallucinations ai",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to monitor ai hallucinations about my company",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": true,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "all",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "ChatGPT company information"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "correct company information chatgpt",
+            "volume": 30,
+            "global_volume": 30,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": true,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to correct company information in chatgpt",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "chatgpt company information",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": true,
+              "transactional": false,
+              "branded": true,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "chatgpt wrong information saas company",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "chatgpt wrong company information",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "chatgpt creator company information",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "chatgpt custom company information",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "chatgpt company information best practices",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "openai chatgpt company information",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "openai chatgpt creator openai company information",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "all",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "fix AI hallucinations"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "how to fix ai hallucinations around your brand",
+            "volume": 20,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations",
+            "volume": 10,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix brand hallucinations in ai models?",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations about brands?",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations about brands",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations brand",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations for my brand",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": true,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "fix brand hallucinations in ai models",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations about my brand",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix brand hallucinations in ai models",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "questions",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "wrong AI answers"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "why does ai give wrong answers",
+            "volume": 30,
+            "global_volume": 40,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "what percentage of ai answers are wrong",
+            "volume": 20,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "why is ai giving me wrong answers",
+            "volume": 10,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix wrong ai answers?",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how often are ai answers wrong",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix wrong ai answers about your business",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why generative ai gives wrong answers",
+            "volume": 10,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how often does ai give wrong answers",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does google ai give wrong answers",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why ai sometimes gives wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does google ai always give wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "what does ai stand for wrong answers only",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why ai gives wrong answers",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why do ai assistants give wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does ai sometimes give wrong answers",
+            "volume": 0,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to make ai give wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does gauth ai get answers wrong",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "why does ai keep giving me wrong answers",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "questions",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "incorrect information ChatGPT"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "how to correct incorrect information in chatgpt",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "questions",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "correct information ChatGPT"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "how to correct company information in chatgpt",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to correct incorrect information in chatgpt",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "questions",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "AI hallucinations company"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "how to stop ai hallucinations about my company",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": 13,
+            "traffic_potential": null,
+            "parent_topic": "what is ai hallucinations",
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to monitor ai hallucinations about my company",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": true,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "questions",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "ChatGPT company information"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "how to correct company information in chatgpt",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "terms": "questions",
+        "match_mode": "terms",
+        "limit": 200,
+        "order_by": "volume:desc",
+        "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features",
+        "keywords": "fix AI hallucinations"
+      },
+      "response": {
+        "keywords": [
+          {
+            "keyword": "how to fix ai hallucinations around your brand",
+            "volume": 20,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations",
+            "volume": 10,
+            "global_volume": 20,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix brand hallucinations in ai models?",
+            "volume": 10,
+            "global_volume": 10,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations about brands?",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations about brands",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations brand",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations for my brand",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": true,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix ai hallucinations about my brand",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {
+              "informational": true,
+              "navigational": false,
+              "commercial": false,
+              "transactional": false,
+              "branded": false,
+              "local": false
+            },
+            "serp_features": []
+          },
+          {
+            "keyword": "how to fix brand hallucinations in ai models",
+            "volume": 0,
+            "global_volume": 0,
+            "difficulty": null,
+            "traffic_potential": null,
+            "parent_topic": null,
+            "intents": {},
+            "serp_features": []
+          }
+        ]
+      }
+    }
+  ],
+  "keyword_overview": {
+    "query": {
+      "country": "US",
+      "keywords": "how to fix wrong ai answers about your business,correct company information chatgpt,how to correct company information in chatgpt,how to fix ai hallucinations around your brand,how to stop ai hallucinations about my company,chatgpt wrong company information,chatgpt incorrect information,how to monitor ai hallucinations about my company",
+      "limit": 100,
+      "select": "keyword,volume,global_volume,difficulty,traffic_potential,parent_topic,intents,serp_features"
+    },
+    "response": {
+      "keywords": [
+        {
+          "keyword": "how to correct company information in chatgpt",
+          "volume": 10,
+          "global_volume": 10,
+          "difficulty": null,
+          "traffic_potential": null,
+          "parent_topic": null,
+          "intents": {},
+          "serp_features": []
+        },
+        {
+          "keyword": "chatgpt incorrect information",
+          "volume": 10,
+          "global_volume": 10,
+          "difficulty": null,
+          "traffic_potential": null,
+          "parent_topic": null,
+          "intents": {},
+          "serp_features": []
+        },
+        {
+          "keyword": "how to stop ai hallucinations about my company",
+          "volume": 10,
+          "global_volume": 10,
+          "difficulty": 13,
+          "traffic_potential": null,
+          "parent_topic": "what is ai hallucinations",
+          "intents": {},
+          "serp_features": []
+        },
+        {
+          "keyword": "how to monitor ai hallucinations about my company",
+          "volume": 0,
+          "global_volume": 0,
+          "difficulty": null,
+          "traffic_potential": null,
+          "parent_topic": null,
+          "intents": {
+            "informational": true,
+            "navigational": false,
+            "commercial": true,
+            "transactional": false,
+            "branded": false,
+            "local": false
+          },
+          "serp_features": []
+        },
+        {
+          "keyword": "correct company information chatgpt",
+          "volume": 30,
+          "global_volume": 30,
+          "difficulty": null,
+          "traffic_potential": null,
+          "parent_topic": null,
+          "intents": {
+            "informational": true,
+            "navigational": false,
+            "commercial": false,
+            "transactional": false,
+            "branded": true,
+            "local": false
+          },
+          "serp_features": []
+        },
+        {
+          "keyword": "chatgpt wrong company information",
+          "volume": 0,
+          "global_volume": 0,
+          "difficulty": null,
+          "traffic_potential": null,
+          "parent_topic": null,
+          "intents": {},
+          "serp_features": []
+        },
+        {
+          "keyword": "how to fix wrong ai answers about your business",
+          "volume": 10,
+          "global_volume": 10,
+          "difficulty": null,
+          "traffic_potential": null,
+          "parent_topic": null,
+          "intents": {},
+          "serp_features": []
+        },
+        {
+          "keyword": "how to fix ai hallucinations around your brand",
+          "volume": 20,
+          "global_volume": 20,
+          "difficulty": null,
+          "traffic_potential": null,
+          "parent_topic": null,
+          "intents": {
+            "informational": true,
+            "navigational": false,
+            "commercial": false,
+            "transactional": false,
+            "branded": false,
+            "local": false
+          },
+          "serp_features": []
+        }
+      ]
+    }
+  },
+  "serp_overview": [
+    {
+      "query": {
+        "country": "US",
+        "keyword": "how to fix wrong ai answers about your business",
+        "top_positions": 10,
+        "select": "position,title,url,type,page_type,domain_rating,traffic,keywords,top_keyword,top_keyword_volume,update_date"
+      },
+      "response": {
+        "positions": []
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "keyword": "how to fix ai hallucinations around your brand",
+        "top_positions": 10,
+        "select": "position,title,url,type,page_type,domain_rating,traffic,keywords,top_keyword,top_keyword_volume,update_date"
+      },
+      "response": {
+        "positions": []
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "keyword": "correct company information chatgpt",
+        "top_positions": 10,
+        "select": "position,title,url,type,page_type,domain_rating,traffic,keywords,top_keyword,top_keyword_volume,update_date"
+      },
+      "response": {
+        "positions": []
+      }
+    },
+    {
+      "query": {
+        "country": "US",
+        "keyword": "google ai answers wrong",
+        "top_positions": 10,
+        "select": "position,title,url,type,page_type,domain_rating,traffic,keywords,top_keyword,top_keyword_volume,update_date"
+      },
+      "response": {
+        "positions": [
+          {
+            "position": 1,
+            "title": null,
+            "url": null,
+            "type": [
+              "ai_overview"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 1,
+            "title": "Google's AI search is producing millions of wrong answers every day",
+            "url": "https://www.reddit.com/r/technology/comments/1sfss0y/googles_ai_search_is_producing_millions_of_wrong/",
+            "type": [
+              "ai_overview_sitelink",
+              "image_th"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 1,
+            "title": "17 cringe-worthy Google AI answers demonstrate the problem with ...",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/cringe-worth-google-ai-overviews",
+            "type": [
+              "ai_overview_sitelink",
+              "image_th"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 1,
+            "title": "Google AI's Insane Answers - YouTube",
+            "url": "https://www.youtube.com/watch?v=ffKEL1eXfTI",
+            "type": [
+              "ai_overview_sitelink",
+              "image_th"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 2,
+            "title": "Google's AI search is producing millions of wrong answers ...",
+            "url": "https://www.reddit.com/r/technology/comments/1sfss0y/googles_ai_search_is_producing_millions_of_wrong/",
+            "type": [
+              "organic"
+            ],
+            "page_type": null,
+            "domain_rating": 95,
+            "traffic": 105,
+            "keywords": 5,
+            "top_keyword": "google ai answers wrong",
+            "top_keyword_volume": 400,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 2,
+            "title": "Why does google ai give wrong answers - Reddit",
+            "url": "https://www.reddit.com/r/google/comments/1daqesu/why_does_google_ai_give_wrong_answers/",
+            "type": [
+              "sitelink"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 2,
+            "title": "Why Google's AI Overviews gets things wrong - Reddit",
+            "url": "https://www.reddit.com/r/google/comments/1d4wkry/why_googles_ai_overviews_gets_things_wrong/",
+            "type": [
+              "sitelink"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 2,
+            "title": "More results from www.reddit.com",
+            "url": "https://www.google.com/search?q=google+ai+answers+wrong+site:www.reddit.com&sca_esv=0c90eb8418d75dcc&hl=en-us&gl=us&sa=X&ved=2ahUKEwjpzIzm7YGXAxWxAHkGHU5xAgsQrQIoAnoECCwQAw",
+            "type": [
+              "sitelink"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 3,
+            "title": "17 cringe-worthy Google AI answers demonstrate the ...",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/cringe-worth-google-ai-overviews",
+            "type": [
+              "organic"
+            ],
+            "page_type": "/Article,/Article/Listicle",
+            "domain_rating": 88,
+            "traffic": 157,
+            "keywords": 3,
+            "top_keyword": "google ai answers wrong",
+            "top_keyword_volume": 400,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 4,
+            "title": "Why is AI getting my answers wrong?",
+            "url": null,
+            "type": [
+              "question"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 4,
+            "title": "How to correct Google AI answers?",
+            "url": null,
+            "type": [
+              "question"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 4,
+            "title": "Are AI answers on Google accurate?",
+            "url": null,
+            "type": [
+              "question"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 4,
+            "title": "Why does Google AI not always answer?",
+            "url": null,
+            "type": [
+              "question"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 5,
+            "title": "Worst Google AI Responses Overview",
+            "url": "https://originality.ai/blog/worst-google-ai-responses",
+            "type": [
+              "organic"
+            ],
+            "page_type": "/Article,/Article/Listicle",
+            "domain_rating": 79,
+            "traffic": 197,
+            "keywords": 6,
+            "top_keyword": "google ai answers wrong",
+            "top_keyword_volume": 400,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 6,
+            "title": "Google AI Overviews under fire for giving dangerous and ...",
+            "url": "https://searchengineland.com/google-ai-overview-fails-442575",
+            "type": [
+              "organic"
+            ],
+            "page_type": "/Article,/Article/News_Update",
+            "domain_rating": 91,
+            "traffic": 25,
+            "keywords": 2,
+            "top_keyword": "google ai answers wrong",
+            "top_keyword_volume": 400,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 7,
+            "title": "Google AI's highlighted answer is wrong after realizing the correct answer",
+            "url": "https://www.reddit.com/r/mildlyinfuriating/comments/1wmyc2g/google_ais_highlighted_answer_is_wrong_after/",
+            "type": [
+              "news",
+              "image_th"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 7,
+            "title": "Did You Know? Google AI Overviews expose AI's Biggest Problem. Google AI Overviews are not scary because they are wrong. They are scary because they sound right. That is the real problem. A recent analysis found that AI Overviews were accurate around",
+            "url": "https://www.linkedin.com/posts/atiq31416_did-you-know-google-ai-overviews-expose-activity-7493894181296218112-TTat",
+            "type": [
+              "news",
+              "image_th"
+            ],
+            "page_type": null,
+            "domain_rating": null,
+            "traffic": null,
+            "keywords": null,
+            "top_keyword": null,
+            "top_keyword_volume": null,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 8,
+            "title": "Study: Google's AI Overviews show millions of wrong ...",
+            "url": "https://www.popsci.com/technology/ai-overview-inaccuracy-google/",
+            "type": [
+              "organic"
+            ],
+            "page_type": "/Article,/Article/Study_or_Research_Findings",
+            "domain_rating": 87,
+            "traffic": 35,
+            "keywords": 5,
+            "top_keyword": "google ai answers wrong",
+            "top_keyword_volume": 400,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 9,
+            "title": "Google AI overviews in 2025: Confidently wrong ...",
+            "url": "https://mashable.com/article/google-ai-overviews-2025-review",
+            "type": [
+              "organic"
+            ],
+            "page_type": "/Article,/Article/News_Update",
+            "domain_rating": 91,
+            "traffic": 16,
+            "keywords": 4,
+            "top_keyword": "google ai answers wrong",
+            "top_keyword_volume": 400,
+            "update_date": "2026-09-22T09:19:26Z"
+          },
+          {
+            "position": 10,
+            "title": "Google's AI Search Fails: From Bizarre Misinformation to ...",
+            "url": "https://moz.com/blog/ai-overviews-fail",
+            "type": [
+              "organic"
+            ],
+            "page_type": "/Article,/Article/Opinion_Piece",
+            "domain_rating": 91,
+            "traffic": 63,
+            "keywords": 4,
+            "top_keyword": "ai fails",
+            "top_keyword_volume": 1800,
+            "update_date": "2026-09-22T09:19:26Z"
+          }
+        ]
+      }
+    }
+  ],
+  "content_helper": {
+    "query": {
+      "country": "US",
+      "keyword": "how to fix wrong ai answers about your business",
+      "top_competitors": 10,
+      "output": "json"
+    },
+    "response": null,
+    "status": "unavailable",
+    "error": "no SERP collected for 'how to fix wrong ai answers about your business' in 'us' in the last 90 days",
+    "request_id": "9a57011608ca8590ae60195f8605aec9"
+  }
+}
+

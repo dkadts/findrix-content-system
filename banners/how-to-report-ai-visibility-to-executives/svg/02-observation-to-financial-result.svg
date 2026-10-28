@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Do not report every signal as ROI</title>
+  <desc id="desc">Three evidence levels separate direct AI observations, intermediate marketing outcomes and financial results.</desc>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@500;600&amp;display=block');
+    text { font-family: Inter, sans-serif !important; }
+    text[font-family^="Courier New"] { font-family: "JetBrains Mono", monospace !important; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBFDFC"/>
+      <stop offset="0.62" stop-color="#F3FBF7"/>
+      <stop offset="1" stop-color="#E9FFF3"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-25%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="17" flood-color="#173527" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <g id="01_background">
+    <rect width="1600" height="900" fill="url(#bg)"/>
+    <circle cx="1370" cy="120" r="310" fill="#00E676" opacity="0.06"/>
+    <path d="M75 655 H1525 M75 735 H1525" stroke="#C8D9D0" stroke-width="1" stroke-dasharray="3 12" opacity="0.48"/>
+  </g>
+
+  <g id="02_heading">
+    <text x="92" y="102" fill="#00AF5C" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">EVIDENCE DISCIPLINE</text>
+    <text x="92" y="182" fill="#101412" font-family="Arial, sans-serif" font-size="68" font-weight="700">Do not report every signal as ROI</text>
+    <text x="94" y="238" fill="#44534B" font-family="Arial, sans-serif" font-size="28">A stronger claim needs a stronger link to the business result.</text>
+    <rect x="92" y="270" width="250" height="11" rx="6" fill="#00E676"/>
+  </g>
+
+  <g id="03_evidence_path" filter="url(#shadow)">
+    <g id="level_direct_observation">
+      <rect x="92" y="354" width="430" height="264" rx="30" fill="#FFFFFF" stroke="#D9E7DF"/>
+      <circle cx="137" cy="401" r="22" fill="#00E676"/>
+      <text x="137" y="409" text-anchor="middle" fill="#0C1B13" font-family="Arial, sans-serif" font-size="18" font-weight="700">1</text>
+      <text x="177" y="410" fill="#101412" font-family="Arial, sans-serif" font-size="27" font-weight="700">Direct observation</text>
+      <text x="128" y="468" fill="#536158" font-family="Arial, sans-serif" font-size="21">What the measurement surface records</text>
+      <g id="direct_items" fill="#101412" font-family="Arial, sans-serif" font-size="22">
+        <text x="128" y="520">• Saved answer</text>
+        <text x="128" y="560">• Cited page or missing citation</text>
+        <text x="128" y="600">• Repeated factual claim</text>
+      </g>
+    </g>
+
+    <g id="level_intermediate_outcome">
+      <rect x="585" y="330" width="430" height="312" rx="30" fill="#0D1812" stroke="#0D1812"/>
+      <circle cx="630" cy="377" r="22" fill="#00E676"/>
+      <text x="630" y="385" text-anchor="middle" fill="#0C1B13" font-family="Arial, sans-serif" font-size="18" font-weight="700">2</text>
+      <text x="670" y="386" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="27" font-weight="700">Intermediate outcome</text>
+      <text x="621" y="444" fill="#B8C8BF" font-family="Arial, sans-serif" font-size="21">What changed after the work</text>
+      <g id="intermediate_items" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22">
+        <text x="621" y="500">• Wrong fact no longer observed</text>
+        <text x="621" y="540">• Owned page cited consistently</text>
+        <text x="621" y="580">• Mentions rise on fixed questions</text>
+      </g>
+      <rect x="621" y="606" width="218" height="9" rx="5" fill="#00E676"/>
+    </g>
+
+    <g id="level_financial_result">
+      <rect x="1078" y="354" width="430" height="264" rx="30" fill="#FFFFFF" stroke="#BCEFD3"/>
+      <circle cx="1123" cy="401" r="22" fill="#00E676"/>
+      <text x="1123" y="409" text-anchor="middle" fill="#0C1B13" font-family="Arial, sans-serif" font-size="18" font-weight="700">3</text>
+      <text x="1163" y="410" fill="#101412" font-family="Arial, sans-serif" font-size="27" font-weight="700">Financial result</text>
+      <text x="1114" y="468" fill="#536158" font-family="Arial, sans-serif" font-size="21">What the business can attribute</text>
+      <g id="financial_items" fill="#101412" font-family="Arial, sans-serif" font-size="22">
+        <text x="1114" y="520">• Qualified pipeline</text>
+        <text x="1114" y="560">• Conversion or retention</text>
+        <text x="1114" y="600">• Revenue or cash-flow impact</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="04_connectors">
+    <path d="M522 486 H575" stroke="#7C9487" stroke-width="4" stroke-linecap="round"/>
+    <path d="M561 472 L575 486 L561 500" fill="none" stroke="#7C9487" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1015 486 H1068" stroke="#7C9487" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1054 472 L1068 486 L1054 500" fill="none" stroke="#7C9487" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="548" y="454" text-anchor="middle" fill="#637269" font-family="Arial, sans-serif" font-size="16" font-weight="700">PROVE</text>
+    <text x="1042" y="454" text-anchor="middle" fill="#637269" font-family="Arial, sans-serif" font-size="16" font-weight="700">ATTRIBUTE</text>
+  </g>
+
+  <g id="05_rule">
+    <rect x="92" y="686" width="1416" height="108" rx="25" fill="#E4FBEE" stroke="#AEEAC9"/>
+    <text x="128" y="728" fill="#00A958" font-family="Courier New, monospace" font-size="18" font-weight="700" letter-spacing="2">REPORTING RULE</text>
+    <text x="128" y="768" fill="#101412" font-family="Arial, sans-serif" font-size="28" font-weight="700">Observation can justify the next test. It does not become ROI without a demonstrated business link.</text>
+  </g>
+
+  <g id="06_brand">
+    <text x="92" y="850" fill="#101412" font-family="Arial, sans-serif" font-size="31" font-weight="700">Findrix</text>
+    <path d="M202 838 L216 852 L240 818" fill="none" stroke="#00E676" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1508" y="848" text-anchor="end" fill="#637269" font-family="Courier New, monospace" font-size="16">AI VISIBILITY · EVIDENCE TIERS</text>
+  </g>
+</svg>

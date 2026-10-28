@@ -1,0 +1,7 @@
+interface:
+  display_name: "Findrix Content Pipeline"
+  short_description: "Route articles and create Yosif LinkedIn posts"
+  default_prompt: "Use $findrix-content-pipeline to plan the next evidence-based Findrix article or Yosif LinkedIn post."
+
+policy:
+  allow_implicit_invocation: true

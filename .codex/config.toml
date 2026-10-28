@@ -1,0 +1,6 @@
+[mcp_servers.ahrefs]
+url = "https://api.ahrefs.com/mcp/mcp?tools=keywords-explorer,serp-overview,content-helper"
+bearer_token_env_var = "AHREFS_MCP_TOKEN"
+
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"

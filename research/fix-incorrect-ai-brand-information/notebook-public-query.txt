@@ -1,0 +1,10 @@
+Audit an article plan titled "How to Fix Incorrect Information About Your Brand in AI Answers" using only the selected public sources.
+
+Return:
+1. Five conclusions that directly change a marketer's next action.
+2. Contradictions or limits that weaken common advice.
+3. Which claims about source tracing, structured data, recrawling, crawler access and repeated testing are supported versus unsupported.
+4. At least three non-obvious findings suitable for an evidence-led outline.
+5. Claims the article must not make.
+
+Distinguish source evidence from inference. Do not use or cite an existing article draft. Do not invent success thresholds, causal mechanisms or implementation requirements that the sources do not state.

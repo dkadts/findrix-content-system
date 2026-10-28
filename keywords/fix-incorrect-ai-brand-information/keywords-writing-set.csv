@@ -1,0 +1,7 @@
+keyword,role,semantic_cluster,mapped_section,usage_rule
+how to fix wrong ai answers about your business,primary,surface-specific correction,Step 3. Fix the information where it originates,Use once naturally in the introduction or Step 3; preserve the business qualifier and never imply direct control over an AI answer.
+how to correct company information in chatgpt,secondary,ChatGPT company-information correction,Step 3. Fix the information where it originates,"Use as a natural reader question; answer with source diagnosis and surface-specific correction, not a ChatGPT editing claim."
+chatgpt incorrect information,secondary,incorrect-answer identification,Step 1. Find out exactly what AI is getting wrong,Use only as a natural variant when defining a reproducible factual mismatch; do not repeat mechanically.
+how to fix ai hallucinations around your brand,secondary,brand-hallucination correction,Step 3. Fix the information where it originates,Concept only: translate hallucination language into fixing the evidence surface; explicitly avoid promising a model-level fix.
+how to monitor ai hallucinations about my company,secondary,multi-engine monitoring,How to manage incorrect AI information across multiple products and engines,Concept only in the scaling section; keep monitoring subordinate to the approved correction and recheck workflow.
+

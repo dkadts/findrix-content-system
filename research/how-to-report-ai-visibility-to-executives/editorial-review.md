@@ -5,14 +5,14 @@
 | Field | Value |
 |---|---|
 | Editorial status | PENDING HUMAN REVIEW |
-| Draft path | `SMM/articles/drafts/how-to-report-ai-visibility-to-executives.md` |
+| Draft path | `drafts/how-to-report-ai-visibility-to-executives.md` |
 | Public body characters | 10,973 including spaces |
 | Human reviewer | Pending |
 | Review date | Pending |
 | Final local path | Pending approval |
 | Topic Notion page | https://app.notion.com/p/4006adb7788481ef9dfed6e56394bcf7?pvs=204 |
 | Draft Notion page | https://app.notion.com/p/4006adb7788481848d58f75875a058cf?pvs=204 |
-| Publication package | `SMM/articles/research/how-to-report-ai-visibility-to-executives/publication-package.md` |
+| Publication package | `research/how-to-report-ai-visibility-to-executives/publication-package.md` |
 
 ## Thesis and logic
 

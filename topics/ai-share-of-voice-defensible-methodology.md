@@ -10,7 +10,7 @@
 | Article slug | ai-share-of-voice-defensible-methodology |
 | Body target | About 10,000 characters including spaces |
 | Length exception | No |
-| Research dossier | `SMM/articles/research/ai-share-of-voice-defensible-methodology/research-dossier.md` |
+| Research dossier | `research/ai-share-of-voice-defensible-methodology/research-dossier.md` |
 | NotebookLM notebook | `73fa9c8e-8123-4673-9913-91f978b1d8ea` |
 
 ## Reader problem

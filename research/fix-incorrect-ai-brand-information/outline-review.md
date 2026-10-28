@@ -1,6 +1,6 @@
 # Outline review: How to Fix Incorrect Information About Your Brand in AI Answers
 
-Working research copy. The Human Gate 1 document lives at `SMM/articles/topics/fix-incorrect-ai-brand-information.md`.
+Working research copy. The Human Gate 1 document lives at `topics/fix-incorrect-ai-brand-information.md`.
 
 ## Review metadata
 
@@ -170,4 +170,3 @@ Reviewer notes:
 - Proceed to Ahrefs keyword research before drafting.
 
 Outline status: APPROVED
-

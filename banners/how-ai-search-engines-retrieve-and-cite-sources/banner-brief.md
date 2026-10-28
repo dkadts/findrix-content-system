@@ -1,6 +1,6 @@
 # Banner set: how-ai-search-engines-retrieve-and-cite-sources
 
-- Source: `SMM/articles/drafts/how-ai-search-engines-retrieve-and-cite-sources.md`
+- Source: `drafts/how-ai-search-engines-retrieve-and-cite-sources.md`
 - Scope: three banners
 - Format: editable layered SVG plus PNG preview
 - Fonts: Inter and JetBrains Mono

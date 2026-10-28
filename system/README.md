@@ -1,6 +1,6 @@
 # Findrix portable content system
 
-This package separates evidence, research depth, editorial structure, prose and release control across articles and founder LinkedIn posts. Copying `SMM/articles/` is sufficient to share the system with another Findrix colleague.
+This package separates evidence, research depth, editorial structure, prose and release control across articles and founder LinkedIn posts. Cloning this repository is sufficient to share the system with another Findrix colleague.
 
 ## Package map
 
@@ -121,14 +121,14 @@ NotebookLM and Ahrefs are research tools. Neither decides the article angle.
 Create a new article research project:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/new_article_project.ps1 `
+powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts/new_article_project.ps1 `
   -Slug <article-slug>
 ```
 
 After Human Gate 1, create its keyword project:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/new_keyword_project.ps1 `
+powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts/new_keyword_project.ps1 `
   -Slug <article-slug>
 ```
 
@@ -152,33 +152,33 @@ powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent codex
 After the full draft exists, scaffold its layered banner project:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/new_banner_project.ps1 `
+powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts/new_banner_project.ps1 `
   -Slug <article-slug> `
   -ArticleTitle '<article title>' `
-  -DraftPath 'SMM/articles/<draft>.md'
+  -DraftPath 'drafts/<slug>.md'
 ```
 
 Validate the outline before Human Gate 1:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/validate_article.ps1 `
-  -DossierPath SMM/articles/research/<slug>/research-dossier.md `
+powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts/validate_article.ps1 `
+  -DossierPath research/<slug>/research-dossier.md `
   -Stage outline
 ```
 
 Validate the approved topic and keyword brief before drafting:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/validate_article.ps1 `
-  -DossierPath SMM/articles/research/<slug>/research-dossier.md `
+powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts/validate_article.ps1 `
+  -DossierPath research/<slug>/research-dossier.md `
   -Stage keywords
 ```
 
 Validate before release:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/validate_article.ps1 `
-  -DossierPath SMM/articles/research/<slug>/research-dossier.md `
-  -ArticlePath SMM/articles/<article>.md `
+powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts/validate_article.ps1 `
+  -DossierPath research/<slug>/research-dossier.md `
+  -ArticlePath drafts/<slug>.md `
   -Stage release
 ```

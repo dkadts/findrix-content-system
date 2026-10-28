@@ -4,7 +4,7 @@
 
 - Notebook: `Findrix Industry Radar — Q4 2026`
 - Notebook ID: `5b0deb21-501e-44d0-bb5b-e51ecb7dbee1`
-- Account: `myrookagency@gmail.com`
+- Account: authorized research account used for this historical run
 - Checked: 26 October 2026
 
 ## Research runs
@@ -37,4 +37,3 @@ Defensible signal cluster:
 ## Research rule learned
 
 NotebookLM deep research is a discovery lead, not an auto-import source list. Import only reviewed originals, then run synthesis against explicit source IDs.
-

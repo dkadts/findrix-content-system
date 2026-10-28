@@ -5,11 +5,11 @@
 | Field | Value |
 |---|---|
 | Editorial status | READY FOR HUMAN REVIEW |
-| Draft path | `SMM/articles/drafts/ai-share-of-voice-defensible-methodology.md` |
+| Draft path | `drafts/ai-share-of-voice-defensible-methodology.md` |
 | Public body characters | 10,521 including spaces; sources and internal appendices excluded |
 | Human reviewer | |
 | Review date | |
-| Final local path | `SMM/articles/final/ai-share-of-voice-defensible-methodology.md` after approval |
+| Final local path | `final/ai-share-of-voice-defensible-methodology.md` after approval |
 | Notion page URL | |
 
 ## Thesis and logic

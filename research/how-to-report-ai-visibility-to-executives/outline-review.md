@@ -9,7 +9,7 @@
 | Approval date | 2026-10-21 |
 | Article slug | `how-to-report-ai-visibility-to-executives` |
 | Body target | About 10,000 characters including spaces |
-| Research dossier | `SMM/articles/research/how-to-report-ai-visibility-to-executives/research-dossier.md` |
+| Research dossier | `research/how-to-report-ai-visibility-to-executives/research-dossier.md` |
 | NotebookLM notebook | `0c0c04d8-5fe0-43be-a899-abc7cc9811d5` |
 
 ## Reader problem

@@ -5,11 +5,11 @@
 | Field | Value |
 |---|---|
 | Editorial status | DRAFT |
-| Draft path | `SMM/articles/drafts/fix-incorrect-ai-brand-information.md` |
+| Draft path | `drafts/fix-incorrect-ai-brand-information.md` |
 | Public body characters | 10970 |
 | Human reviewer | |
 | Review date | |
-| Final local path | `SMM/articles/final/fix-incorrect-ai-brand-information.md` |
+| Final local path | `final/fix-incorrect-ai-brand-information.md` |
 | Notion page URL | `https://app.notion.com/p/DRAFT-How-to-Fix-Incorrect-Information-About-Your-Brand-in-AI-Answers-3fe6adb7788480a18d3fd9996aec00b3` |
 
 ## Thesis and logic

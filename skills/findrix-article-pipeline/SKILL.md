@@ -1,6 +1,6 @@
 ---
 name: findrix-article-pipeline
-description: Research, outline, draft, review or refresh a Findrix long-form article using real material, NotebookLM retrieval, Ahrefs keyword data, an atomic evidence ledger and two mandatory human approval gates. Use for work under SMM/articles; do not use for short social posts.
+description: Research, outline, draft, review or refresh a Findrix long-form article using real material, NotebookLM retrieval, Ahrefs keyword data, an atomic evidence ledger and two mandatory human approval gates. Use from the content-system repository root; do not use for short social posts.
 ---
 
 # Findrix article pipeline
@@ -61,7 +61,7 @@ NotebookLM is a retrieval and synthesis assistant, not a citable source. Save im
 
 Use the official hosted Ahrefs MCP when available. Use tool groups `keywords-explorer`, `serp-overview` and `content-helper` as needed.
 
-If Ahrefs MCP is unavailable, use `scripts/collect_ahrefs_keywords.ps1` with `AHREFS_API_KEY`. Never invent search volume, difficulty, traffic potential or intent data. Never treat Google search volume as AI prompt demand.
+If Ahrefs MCP is unavailable, use `skills/findrix-article-pipeline/scripts/collect_ahrefs_keywords.ps1` with `AHREFS_API_KEY`. Never invent search volume, difficulty, traffic potential or intent data. Never treat Google search volume as AI prompt demand.
 
 ## Stage 1: research and outline
 
@@ -88,7 +88,7 @@ Do not write article prose until `outline-review.md` contains `Outline status: A
 ## Stage 2: draft and editorial review
 
 1. Re-read the approved topic package and reviewer edits.
-2. Create `../../keywords/<slug>/` with `scripts/new_keyword_project.ps1`, then collect Ahrefs data for the approved topics.
+2. Create `keywords/<slug>/` with `skills/findrix-article-pipeline/scripts/new_keyword_project.ps1`, then collect Ahrefs data for the approved topics.
 3. Cluster the raw Ahrefs pool by reader intent, required answer and approved section; remove duplicate meanings.
 4. Save only the curated active phrases to `../../keywords/<slug>/keywords-writing-set.csv`.
 5. Complete `../../keywords/<slug>/keyword-brief.md` with status `READY FOR DRAFT` only after semantic pruning.
@@ -110,7 +110,7 @@ Do not write article prose until `outline-review.md` contains `Outline status: A
 21. If Notion MCP and a parent page are configured, publish the unchanged final article and record its URL.
 22. After the full draft exists, extract its thesis, decision model and running example into `../../banners/<slug>/banner-brief.md`.
 23. Generate exactly three 1600 x 900 layered SVG sources with the naming and layer contract in `08-article-visuals.md`.
-24. Verify edit access to the Findrix Figma file under `danila@findrix.ai`, create the matching section and three editable frames on page `Banners`, then export review PNGs.
+24. Verify edit access through the authorized Findrix Figma account, create the matching section and three editable frames on page `Banners`, then export review PNGs.
 25. Add the PNGs at the approved reasoning transitions in local Markdown and the matching Notion draft. Never place a banner before the opening text or after the closing text.
 
 Do not release until `editorial-review.md` contains `Editorial status: APPROVED` with reviewer and date.

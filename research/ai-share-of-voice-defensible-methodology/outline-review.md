@@ -1,6 +1,6 @@
 # Outline review: AI Share of Voice — Which measurement method is defensible?
 
-Working research copy. The Human Gate 1 document lives at `SMM/articles/topics/ai-share-of-voice-defensible-methodology.md`.
+Working research copy. The Human Gate 1 document lives at `topics/ai-share-of-voice-defensible-methodology.md`.
 
 ## Review metadata
 

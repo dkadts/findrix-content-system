@@ -10,8 +10,8 @@
 | JTBD | Turn AI visibility observations into a defensible executive decision without presenting intermediate metrics as ROI. |
 | Audience | B2B marketing, GEO and content leaders reporting to a CEO, CFO, CMO or client executive |
 | Intended action | Produce a one-page decision memo connecting each finding to evidence strength, business exposure, owner, budget action and next validation. |
-| Draft path | `SMM/articles/drafts/how-to-report-ai-visibility-to-executives.md` after Human Gate 1 |
-| Notebook ID | `0c0c04d8-5fe0-43be-a899-abc7cc9811d5` (`myrookagency@gmail.com`) |
+| Draft path | `drafts/how-to-report-ai-visibility-to-executives.md` after Human Gate 1 |
+| Notebook ID | `0c0c04d8-5fe0-43be-a899-abc7cc9811d5` (historical example; access is account-specific) |
 
 ## Editorial question
 
@@ -38,11 +38,11 @@ Which AI visibility evidence is strong enough to support a budget decision, and 
 | S-004 | AI Performance in Bing Webmaster Tools | Microsoft Bing | Official platform documentation | https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/ | 2026-10-21 | Citation, page and grounding-query limits | Preview product; sampled and aggregated data |
 | S-005 | Findrix methodology | Findrix | Live product source | https://www.findrix.ai/methodology | 2026-10-21 | Per-engine reporting, fixed questions, ranges and reruns | Product-owned methodology; behavior needs owner review before release |
 | S-006 | Findrix product page | Findrix | Live product source | https://www.findrix.ai/product | 2026-10-21 | Current product/reporting capabilities | Product-owned source |
-| S-007 | Findrix audience canon | Findrix | Internal customer evidence | `SMM/articles/canon/audience-canon.md` | 2026-10-21 | Trust, interpretation and decision-maker handoff | Qualitative sample; frequencies must retain denominators and limits |
-| S-008 | Product core description | Findrix | Internal product canon | `SMM/articles/canon/product-core-description.md` | 2026-10-21 | Workflow and report objects | Requires product-owner verification |
-| S-009 | Product methodology | Findrix | Internal methodology canon | `SMM/articles/canon/product-methodology.md` | 2026-10-21 | Measurement constraints and terminology | Proprietary method is not an industry standard |
-| S-010 | Findrix Strategy Brief | Findrix | Internal strategy | `SMM/articles/strategy-sources/Findrix-Strategy-Brief.pdf` | 2026-10-21 | Commercial hypotheses and proposed proof artifacts | Discovery only; not public evidence by itself |
-| S-011 | GEO Competitor Landscape | Findrix | Internal market audit | `SMM/articles/strategy-sources/Findrix-GEO-Competitor-Landscape.pdf` | 2026-10-21 | Hypotheses about mention/citation budget paths | Dated category sample; not universal |
+| S-007 | Findrix audience canon | Findrix | Internal customer evidence | `canon/audience-canon.md` | 2026-10-21 | Trust, interpretation and decision-maker handoff | Qualitative sample; frequencies must retain denominators and limits |
+| S-008 | Product core description | Findrix | Internal product canon | `canon/product-core-description.md` | 2026-10-21 | Workflow and report objects | Requires product-owner verification |
+| S-009 | Product methodology | Findrix | Internal methodology canon | `canon/product-methodology.md` | 2026-10-21 | Measurement constraints and terminology | Proprietary method is not an industry standard |
+| S-010 | Findrix Strategy Brief | Findrix | Internal strategy | `strategy-sources/Findrix-Strategy-Brief.pdf` | 2026-10-21 | Commercial hypotheses and proposed proof artifacts | Discovery only; not public evidence by itself |
+| S-011 | GEO Competitor Landscape | Findrix | Internal market audit | `strategy-sources/Findrix-GEO-Competitor-Landscape.pdf` | 2026-10-21 | Hypotheses about mention/citation budget paths | Dated category sample; not universal |
 
 ## Real-material inventory
 

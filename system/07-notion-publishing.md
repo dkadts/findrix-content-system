@@ -10,7 +10,7 @@ Use the official hosted Notion MCP server:
 
 Authentication uses OAuth. Do not put OAuth tokens in `.env` or repository files. Each colleague authorizes their own Notion account and receives only the access allowed by that account.
 
-The shared server configuration lives in `.codex/config.toml`. Open `SMM/articles/` as the Codex project root so the project-level configuration is discovered, then run `codex mcp login notion` locally.
+The shared server configuration lives in `.codex/config.toml`. Open the cloned repository as the Codex project root so the project-level configuration is discovered, then run `codex mcp login notion` locally.
 
 ## Destination
 

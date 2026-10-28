@@ -10,7 +10,7 @@
 | Article slug | `how-ai-search-engines-retrieve-and-cite-sources` |
 | Body target | About 10,000 characters including spaces |
 | Length exception | No |
-| Research dossier | `SMM/articles/research/how-ai-search-engines-retrieve-and-cite-sources/research-dossier.md` |
+| Research dossier | `research/how-ai-search-engines-retrieve-and-cite-sources/research-dossier.md` |
 | NotebookLM notebook | `7a58801e-4e0b-493a-9593-2fa00b0c3247` |
 
 ## Reader problem

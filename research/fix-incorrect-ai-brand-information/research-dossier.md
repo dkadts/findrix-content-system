@@ -50,10 +50,10 @@ How can a team identify which evidence surface is carrying a wrong brand fact be
 | S-009 | Overview of OpenAI Crawlers | OpenAI | platform | `https://developers.openai.com/api/docs/bots` | live documentation | 2026-10-14 | 2 | `d30a3118-8511-4713-ae05-a841752ba9fb` | Search, training and user-fetch crawlers are distinct |
 | S-010 | Perplexity Crawlers | Perplexity | platform | `https://docs.perplexity.ai/guides/bots` | live documentation | 2026-10-14 | 2 | `cb915975-d479-467e-a68a-0fa1b99b1de0` | Search and user-fetch crawlers are distinct |
 | S-011 | IndexNow FAQ | IndexNow | platform | `https://www.indexnow.org/faq` | live documentation | 2026-10-14 | 2 | `bd66bded-5781-494a-9461-46000d406653` | Notification scope and no indexing guarantee |
-| S-012 | How to write a Findrix article | Findrix | internal | `SMM/articles/01_article-writing-guide.md` | 2026-10-01 | 2026-10-14 | 5 | `fb55de41-d3a4-45f2-9b0e-6353d9bcb3c3` | Product behavior and article rules; public product claims need live confirmation |
+| S-012 | How to write a Findrix article | Findrix | internal | `01_article-writing-guide.md` | 2026-10-01 | 2026-10-14 | 5 | `fb55de41-d3a4-45f2-9b0e-6353d9bcb3c3` | Product behavior and article rules; public product claims need live confirmation |
 | S-013 | Retrieval-Augmented Generation with Conflicting Evidence | Shiri et al. | study | `https://arxiv.org/abs/2504.13079` | 2025 | 2026-10-19 | 3 | `a1933bc6-35cc-4708-950b-901e60efea2e` | Experimental RAG evidence; supports conflict risk, not attribution to a specific commercial engine |
 | S-014 | POSIX: A Prompt Sensitivity Index for Large Language Models | EMNLP Findings | study | `https://aclanthology.org/2024.findings-emnlp.852/` | 2024 | 2026-10-19 | 3 | `d56bd929-8aeb-4826-91ae-ed664e467ea3` | Supports prompt sensitivity; does not define a commercial monitoring threshold |
-| S-015 | Findrix audience canon | Findrix customer research | internal | `SMM/articles/canon/audience-canon.md` | snapshot 2026-10-19 | 2026-10-19 | 5 | not uploaded | Primary buyer evidence retained locally; publication permission not assumed |
+| S-015 | Findrix audience canon | Findrix customer research | internal | `canon/audience-canon.md` | snapshot 2026-10-19 | 2026-10-19 | 5 | not uploaded | Primary buyer evidence retained locally; publication permission not assumed |
 
 ## Evidence ledger
 

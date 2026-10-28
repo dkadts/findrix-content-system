@@ -212,7 +212,7 @@ Findrix поддерживает этот процесс в четырех ме�
 5. Perplexity, «Perplexity Crawlers». https://docs.perplexity.ai/guides/bots
 6. IndexNow, «FAQ». https://www.indexnow.org/faq
 7. Findrix, «Methodology». https://www.findrix.ai/methodology
-8. Внутренний источник: `SMM/articles/01_article-writing-guide.md`.
+8. Внутренний источник: `01_article-writing-guide.md`.
 9. Внутренний источник: `canon/product-methodology.md`.
 
 # [Приложение с фактами: удалить перед публикацией]

@@ -1,7 +1,7 @@
 # Banner set: How to Report AI Visibility to Executives
 
 - Slug: `how-to-report-ai-visibility-to-executives`
-- Draft: `SMM/articles/drafts/how-to-report-ai-visibility-to-executives.md`
+- Draft: `drafts/how-to-report-ai-visibility-to-executives.md`
 - Scope: three banners
 - Editorial job: decision framework, evidence discipline and budget routing
 - Figma file: `Findrix`

@@ -1,6 +1,7 @@
 $ErrorActionPreference = 'Stop'
-$docx = (Resolve-Path 'SMM/articles/reels/findrix-radar-leenor/Findrix-Reel-Script-LeeNor-Product-Focused.docx').Path
-$outputDirectory = (Resolve-Path 'SMM/articles/reels/findrix-radar-leenor/qa-render').Path
+$docx = (Resolve-Path (Join-Path $PSScriptRoot 'Findrix-Reel-Script-LeeNor-Product-Focused.docx')).Path
+$outputDirectory = Join-Path $PSScriptRoot 'qa-render'
+New-Item -ItemType Directory -Path $outputDirectory -Force | Out-Null
 $pdf = Join-Path $outputDirectory 'Findrix-Reel-Script-LeeNor-Product-Focused.pdf'
 $log = Join-Path $outputDirectory 'word-render.log'
 

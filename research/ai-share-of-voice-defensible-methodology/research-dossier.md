@@ -11,8 +11,8 @@
 | Audience | In-house SEO/GEO leads, brand and product marketers, and agencies accountable for AI visibility reporting. |
 | Why now | Current vendors use the same labels for materially different calculations, while LLM answers and prompt portfolios introduce sampling variation. |
 | Intended action | Audit an existing report with the proposed checklist; keep or replace the metric based on its decision fit; create a new baseline after material methodology changes. |
-| Draft path | `SMM/articles/drafts/ai-share-of-voice-defensible-methodology.md` until Human Gate 2; release path is `SMM/articles/final/ai-share-of-voice-defensible-methodology.md` |
-| Notebook ID | `73fa9c8e-8123-4673-9913-91f978b1d8ea` (`myrookagency@gmail.com`) |
+| Draft path | `drafts/ai-share-of-voice-defensible-methodology.md` until Human Gate 2; release path is `final/ai-share-of-voice-defensible-methodology.md` |
+| Notebook ID | `73fa9c8e-8123-4673-9913-91f978b1d8ea` (historical example; access is account-specific) |
 
 ## Editorial question
 
@@ -52,9 +52,9 @@ What must an AI Share of Voice method disclose and control before a marketing te
 | S-008 | Confidence intervals | NIST/SEMATECH | Statistical reference | https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm | current handbook | 2026-10-19 | Primary reference | `c21e6dff-d96a-44f4-992e-046c88b3617a` | Wilson interval for proportions |
 | S-009 | Demystifying Prompts in Language Models via Perplexity Estimation | ACL Anthology | Peer-reviewed research | https://aclanthology.org/2023.findings-emnlp.679/ | 2023-12 | 2026-10-19 | Primary research | `801606f1-df60-4ac4-8f9f-df6f10f0048b` | Prompt choice changes measured performance |
 | S-010 | Chat Completions API reference | OpenAI | Official technical documentation | https://platform.openai.com/docs/api-reference/chat/object | current | 2026-10-19 | Primary | `c7939beb-7a53-4c7a-8683-9d005c8024bb` | Determinism is not guaranteed even with a seed |
-| S-011 | Audience canon | Findrix | Internal customer research synthesis | `SMM/articles/canon/audience-canon.md` | updated 2026 | 2026-10-19 | Internal primary synthesis | `6050ddbc-ca45-4b40-af90-828d196cd9fb` | Explainability and silent methodology changes |
-| S-012 | Product methodology | Findrix | Internal product canon | `SMM/articles/canon/product-methodology.md` | updated 2026 | 2026-10-19 | Internal canonical | `0318a132-eccb-4e7d-9c3f-08bf2ce8c995` | Formula design and uncertainty treatment |
-| S-013 | Decision log | Findrix | Internal confirmed decisions | `SMM/articles/canon/decisions.md` | updated 2026 | 2026-10-19 | Internal canonical | `0f595559-c1de-4de0-83fe-6fffa308982b` | Branded prompts excluded from Findrix SoV |
+| S-011 | Audience canon | Findrix | Internal customer research synthesis | `canon/audience-canon.md` | updated 2026 | 2026-10-19 | Internal primary synthesis | `6050ddbc-ca45-4b40-af90-828d196cd9fb` | Explainability and silent methodology changes |
+| S-012 | Product methodology | Findrix | Internal product canon | `canon/product-methodology.md` | updated 2026 | 2026-10-19 | Internal canonical | `0318a132-eccb-4e7d-9c3f-08bf2ce8c995` | Formula design and uncertainty treatment |
+| S-013 | Decision log | Findrix | Internal confirmed decisions | `canon/decisions.md` | updated 2026 | 2026-10-19 | Internal canonical | `0f595559-c1de-4de0-83fe-6fffa308982b` | Branded prompts excluded from Findrix SoV |
 
 ## Real-material inventory
 

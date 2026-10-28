@@ -1,6 +1,6 @@
 # Banner set: ai-share-of-voice-defensible-methodology
 
-- Source: `SMM/articles/drafts/ai-share-of-voice-defensible-methodology.md`
+- Source: `drafts/ai-share-of-voice-defensible-methodology.md`
 - Scope: three banners
 - Format: editable layered SVG plus PNG preview
 - Fonts: Inter and JetBrains Mono

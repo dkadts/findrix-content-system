@@ -10,7 +10,7 @@
 | Article slug | fix-incorrect-ai-brand-information |
 | Body target | About 10,000 characters including spaces |
 | Length exception | No |
-| Research dossier | `SMM/articles/research/fix-incorrect-ai-brand-information/research-dossier.md` |
+| Research dossier | `research/fix-incorrect-ai-brand-information/research-dossier.md` |
 | NotebookLM notebook | `7c638df3-b43e-4da2-af49-8eaf19e9a50d` |
 
 ## Reader problem

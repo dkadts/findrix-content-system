@@ -88,7 +88,7 @@ function router(data) {
 const sets = [
   {
     slug: 'ai-share-of-voice-defensible-methodology',
-    source: 'SMM/articles/drafts/ai-share-of-voice-defensible-methodology.md',
+    source: 'drafts/ai-share-of-voice-defensible-methodology.md',
     banners: [
       ['01-same-answers-different-denominator.svg', comparison({label:'Metric design',title:'The denominator changes the answer',subtitle:'The same 100 AI answers can produce two correct percentages.',description:'Same answers produce 30 percent response visibility and 50 percent tracked-brand mention share.',cards:[{title:['Response visibility'],body:['Brand A appears in 30','of 100 tracked answers'],metric:'30%'},{title:['Tracked-brand','mention share'],body:['Brand A has 30 of 60','tracked-brand mentions'],metric:'50%',dark:true}],ruleLabel:'What changed',rule:'The answers stayed fixed. Only the denominator — and therefore the claim — changed.',tag:'AI Share of Voice · Denominators'})],
       ['02-three-methods-three-claims.svg', comparison({label:'Method selection',title:'Three methods answer three questions',subtitle:'Choose the calculation only after defining the decision.',description:'Three AI Share of Voice methods support different claims.',cards:[{title:['Response','visibility'],body:['Share of tracked answers','where the brand appears'],metric:'INCLUSION'},{title:['Mention','share'],body:['Share of mentions inside','a fixed competitor set'],metric:'PROMINENCE',dark:true},{title:['Weighted','exposure'],body:['Modeled visibility after','applying demand weights'],metric:'DIRECTION'}],ruleLabel:'Boundary',rule:'None of these methods measures AI market share, audience reach or revenue by itself.',tag:'AI Share of Voice · Methods'})],
@@ -97,7 +97,7 @@ const sets = [
   },
   {
     slug: 'fix-incorrect-ai-brand-information',
-    source: 'SMM/articles/drafts/fix-incorrect-ai-brand-information.md',
+    source: 'drafts/fix-incorrect-ai-brand-information.md',
     banners: [
       ['01-verify-the-claim.svg', flow({label:'Step 1',title:'Verify the error before fixing it',subtitle:'One screenshot is an alert, not yet a diagnosis.',description:'A repeatable test separates factual mismatch, opinion and generation variation.',steps:[{title:['Freeze the','question'],body:['Exact wording','Same settings']},{title:['Save the','answer'],body:['Engine · date','Visible sources']},{title:['Repeat the','same test'],body:['Do not rewrite','the prompt']},{title:['Classify the','result'],body:['Fact · opinion','or variation']}],focus:2,ruleLabel:'Output',rule:'The answer states X; the current authoritative source states Y.',tag:'Incorrect AI Information · Verify'})],
       ['02-fix-the-evidence-surface.svg', router({label:'Step 3',title:'Fix the surface carrying the wrong fact',subtitle:'The correct action depends on where the old information lives.',description:'Decision router for correcting owned, third-party, stale-index and mixed-source errors.',leftLabel:'Wrong fact lives on',rightLabel:'First action',rows:[{from:'Your own page',to:'Correct the canonical page'},{from:'A third-party page',to:'Request a source update'},{from:'A stale index or blocked crawl',to:'Restore access and request recrawl'},{from:'Unknown or mixed sources',to:'Remove conflicts and keep tracing',warning:true}],tag:'Incorrect AI Information · Source'})],
@@ -106,7 +106,7 @@ const sets = [
   },
   {
     slug: 'how-ai-search-engines-retrieve-and-cite-sources',
-    source: 'SMM/articles/drafts/how-ai-search-engines-retrieve-and-cite-sources.md',
+    source: 'drafts/how-ai-search-engines-retrieve-and-cite-sources.md',
     banners: [
       ['01-four-gates-in-the-source-path.svg', flow({label:'Source path',title:'A page must pass four gates',subtitle:'Diagnose the earliest failed stage before changing content.',description:'Four stages between a published page and supported claim in an AI answer.',steps:[{title:['Access and','eligibility'],body:['Can search','reach it?']},{title:['Retrieval'],body:['Does it answer','the question?']},{title:['Selection'],body:['Was this source','chosen?']},{title:['Claim','support'],body:['Does the passage','support the claim?']}],focus:0,ruleLabel:'Diagnostic rule',rule:'A later-stage improvement cannot repair an earlier-stage failure.',tag:'AI Citations · Source Path'})],
       ['02-match-claim-to-source.svg', comparison({label:'Evidence roles',title:'Match the claim to the right source',subtitle:'One page should not be asked to prove every kind of claim.',description:'Current facts, technical mechanisms and comparative judgments require different evidence surfaces.',cards:[{title:['Current product','fact'],body:['Price · feature','integration · availability'],metric:'PRODUCT DOCS'},{title:['Method or','mechanism'],body:['Traceable expertise','and primary evidence'],metric:'PRIMARY SOURCE',dark:true},{title:['Comparison or','recommendation'],body:['A brand cannot validate','its own superiority'],metric:'INDEPENDENT'}],ruleLabel:'Evidence fit',rule:'Choose the source qualified to carry the claim — not the source easiest to publish.',tag:'AI Citations · Evidence Roles'})],

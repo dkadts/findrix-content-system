@@ -86,7 +86,7 @@ Editorial status: DRAFT
 | Field | Value |
 |---|---|
 | Editorial status | DRAFT |
-| Draft path | `SMM/articles/drafts/how-ai-search-engines-retrieve-and-cite-sources.md` |
+| Draft path | `drafts/how-ai-search-engines-retrieve-and-cite-sources.md` |
 | Public body characters | 10,891 including spaces |
 | Human reviewer | Pending |
 | Review date | Pending |

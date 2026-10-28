@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | Notebook | `7c638df3-b43e-4da2-af49-8eaf19e9a50d` |
-| Account | `myrookagency@gmail.com` |
+| Account | authorized research account used for this historical run |
 | Refreshed | 2026-10-19 |
 | Role | Retrieval and contradiction discovery only; original sources remain the evidence |
 

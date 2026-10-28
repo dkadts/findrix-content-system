@@ -36,10 +36,9 @@ Research depth follows claim risk, not word count.
 
 ## Output locations
 
-- Article topics: `SMM/articles/topics/`
+- Article topics: `topics/`
 - Article drafts/finals: existing article directories
-- LinkedIn post cards: `SMM/articles/linkedin/yosif/topics/`
-- LinkedIn drafts: `SMM/articles/linkedin/yosif/drafts/`
-- Approved LinkedIn copy: `SMM/articles/linkedin/yosif/final/`
-- LinkedIn creative briefs and exports: `SMM/articles/linkedin/yosif/banners/<slug>/`
-
+- LinkedIn post cards: `linkedin/yosif/topics/`
+- LinkedIn drafts: `linkedin/yosif/drafts/`
+- Approved LinkedIn copy: `linkedin/yosif/final/`
+- LinkedIn creative briefs and exports: `linkedin/yosif/banners/<slug>/`

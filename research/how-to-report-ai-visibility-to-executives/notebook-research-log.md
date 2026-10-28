@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | Notebook ID | `0c0c04d8-5fe0-43be-a899-abc7cc9811d5` |
-| Account | `myrookagency@gmail.com` |
+| Account | authorized research account used for this historical run |
 | Created | 2026-10-21 |
 | Purpose | Strategy extraction, source synthesis and challenge pass |
 

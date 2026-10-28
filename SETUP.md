@@ -1,6 +1,6 @@
 # Подключение сервисов
 
-Все команды выполняются из корня `SMM/articles/`. Секреты хранятся только локально.
+Все команды выполняются из корня клонированного репозитория. Секреты хранятся только локально.
 
 ## 1. Базовая настройка
 
@@ -131,6 +131,7 @@ https://mcp.figma.com/mcp
 Codex:
 
 ```powershell
+codex mcp add figma --url https://mcp.figma.com/mcp
 codex mcp login figma
 ```
 
@@ -140,7 +141,7 @@ Claude Code:
 claude mcp add --transport http figma https://mcp.figma.com/mcp
 ```
 
-Затем завершите OAuth через `/mcp`. Аккаунт должен иметь edit access к Findrix UI Kit и странице `Banners`. Для записи вне Drafts обычно нужен Full seat. Вход в Figma в обычном браузере не означает, что MCP использует тот же аккаунт.
+Используйте ровно одно подключение Figma: официальный plugin клиента или добавленный вручную remote MCP, но не оба сразу. Затем завершите OAuth через `/mcp`. Аккаунт должен иметь edit access к Findrix UI Kit и странице `Banners`. Для записи вне Drafts обычно нужен Full seat. Вход в Figma в обычном браузере не означает, что MCP использует тот же аккаунт.
 
 Если remote MCP недоступен, Figma desktop MCP можно включить в Dev Mode; локальный endpoint — `http://127.0.0.1:3845/mcp`. Desktop MCP не является равноценной заменой для записи на canvas.
 

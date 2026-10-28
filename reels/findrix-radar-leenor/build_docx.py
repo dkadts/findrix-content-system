@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from docx import Document
 from docx.enum.section import WD_SECTION
 from docx.enum.text import WD_BREAK, WD_LINE_SPACING
@@ -6,7 +8,7 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 
-OUTPUT = r"SMM/articles/reels/findrix-radar-leenor/Findrix-Reel-Script-LeeNor-Rewritten.docx"
+OUTPUT = Path(__file__).resolve().parent / "Findrix-Reel-Script-LeeNor-Rewritten.docx"
 
 
 def set_cell_shading(cell, fill):

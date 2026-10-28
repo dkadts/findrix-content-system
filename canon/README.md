@@ -1,6 +1,6 @@
 # Portable Findrix article canon
 
-This directory contains local snapshots of the external files required by the article system. A colleague should be able to copy `SMM/articles/` and run the workflow without access to the rest of the original repository.
+This directory contains local snapshots of the external files required by the article system. A colleague should be able to clone this repository and run the workflow without access to the original monorepo.
 
 | File | Purpose | Snapshot source |
 |---|---|---|

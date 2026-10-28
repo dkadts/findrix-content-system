@@ -7,8 +7,8 @@
     "language": "English",
     "collected": "2026-10-19",
     "access_method": "Official Ahrefs MCP server (Ahrefs API v3 tools)",
-    "topic_package": "SMM/articles/topics/fix-incorrect-ai-brand-information.md",
-    "research_dossier": "SMM/articles/research/fix-incorrect-ai-brand-information/research-dossier.md",
+    "topic_package": "topics/fix-incorrect-ai-brand-information.md",
+    "research_dossier": "research/fix-incorrect-ai-brand-information/research-dossier.md",
     "seeds": [
       "incorrect AI brand information",
       "wrong AI answers",
@@ -2091,4 +2091,3 @@
     "request_id": "9a57011608ca8590ae60195f8605aec9"
   }
 }
-

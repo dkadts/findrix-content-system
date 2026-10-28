@@ -4,6 +4,3 @@ bearer_token_env_var = "AHREFS_MCP_TOKEN"
 
 [mcp_servers.notion]
 url = "https://mcp.notion.com/mcp"
-
-[mcp_servers.figma]
-url = "https://mcp.figma.com/mcp"

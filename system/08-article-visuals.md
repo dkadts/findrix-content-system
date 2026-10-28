@@ -59,11 +59,11 @@ The SVG files are the portable local source of truth. The matching Figma frames 
 - File: `Findrix`
 - UI kit: `https://www.figma.com/design/joloz4bQ0N8xlSKgyQjMJa/Findrix?node-id=0-1`
 - Page: `Banners`
-- Expected editor account: `danila@findrix.ai`
+- Account: any authorized Findrix account with edit access
 
 Before every production run, verify that the active Figma session can edit the file and that the `Banners` page is visible. Viewing or commenting access is insufficient. Never request, store or automate account credentials.
 
-Use the installed Figma plugin as the single owner of the official remote server `https://mcp.figma.com/mcp`. Do not add a duplicate manual `mcp_servers.figma` entry. OAuth is account-specific: connect the Figma plugin as `danila@findrix.ai`; a Figma or Google login in an unrelated browser profile does not connect Codex.
+Use exactly one owner of the official remote server `https://mcp.figma.com/mcp`: the installed Figma plugin when the client supports it, or one manual MCP entry otherwise. Do not configure both. OAuth is account-specific; a Figma or Google login in an unrelated browser profile does not connect the AI client.
 
 Create one section named `<slug>` on `Banners`, containing three 1600 x 900 frames named:
 

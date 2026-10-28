@@ -6,7 +6,7 @@ Notebook ID: `7a58801e-4e0b-493a-9593-2fa00b0c3247`
 
 | Field | Value |
 |---|---|
-| Account | `myrookagency@gmail.com` |
+| Account | authorized research account used for this historical run |
 | Refreshed | 2026-10-21 |
 | Role | Retrieval, contradiction discovery and structure challenge only; original sources remain the evidence. |
 | Conversation | `b716d529-3cf8-4371-a892-70671c9d417e` |
@@ -19,7 +19,7 @@ Notebook ID: `7a58801e-4e0b-493a-9593-2fa00b0c3247`
 
 | Date | Research question | Answer summary | Cited source IDs | Verification action | Result |
 |---|---|---|---|---|---|
-| 2026-10-21 | Is the configured NotebookLM session usable? | Interactive login restored the CLI profile for `myrookagency@gmail.com`; token fetch is valid. | none | Ran `login`, then `auth check --test --json`. | complete |
+| 2026-10-21 | Is the configured NotebookLM session usable? | Interactive login restored the historical CLI profile; token fetch was valid. | none | Ran `login`, then `auth check --test --json`. | complete |
 | 2026-10-21 | Are the four-stage model, thesis and reader journey supported? | The access → retrieval → selection → support model is supported. The “earliest failed stage” rule and source-role matrix are editorial synthesis, not platform mandates. | S-001, S-003–S-010 | Checked cited passages against original sources and dossier limitations. Conversation turn 1. | accepted with limits |
 | 2026-10-21 | Which recommendations in the first answer overreach the evidence? | Model memory belongs only as a caveat for uncited mentions; platform-specific breadth/depth tactics, targeting hidden subqueries and causal evidence-block claims are unsupported. Findrix should remain after the manual workflow. | S-003, S-004, S-008–S-010 | Ran a precision follow-up and rejected recommendations based mainly on correlations or pre-submission findings. Conversation turn 2. | accepted; overreach removed |
 

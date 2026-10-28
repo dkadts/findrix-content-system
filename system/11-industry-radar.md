@@ -48,7 +48,7 @@ NotebookLM is the comparison workspace. Original sources remain the evidence.
 
 Create one card per candidate development using `industry-signal-template.md` and store it under:
 
-`SMM/articles/research/industry-radar/YYYY-MM/<signal-slug>.md`
+`research/industry-radar/YYYY-MM/<signal-slug>.md`
 
 Each card must answer:
 
@@ -63,13 +63,13 @@ Each card must answer:
 
 Search these locations before approving a topic:
 
-- `SMM/articles/topics/`
-- `SMM/articles/final/`
-- `SMM/articles/linkedin/yosif/topics/`
-- `SMM/articles/linkedin/yosif/drafts/`
-- `SMM/articles/linkedin/yosif/final/`
+- `topics/`
+- `final/`
+- `linkedin/yosif/topics/`
+- `linkedin/yosif/drafts/`
+- `linkedin/yosif/final/`
 - the approved-post spreadsheet and Notion index when available.
-- `SMM/articles/system/content-history-index.md`
+- `system/content-history-index.md`
 
 Compare the candidate against existing content on four levels:
 

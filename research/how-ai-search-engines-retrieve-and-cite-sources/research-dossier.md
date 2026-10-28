@@ -11,8 +11,8 @@
 | Audience | B2B marketing, content and SEO leaders responsible for AI visibility |
 | Why now | AI engines expose citations, but their retrieval and citation behavior differs by engine, query and interface; conventional rank-based reasoning does not fully explain the result. |
 | Intended action | Build a query-level source map, classify the failed stage, fix the correct evidence surface and retest the same question set. |
-| Draft path | `SMM/articles/drafts/how-ai-search-engines-retrieve-and-cite-sources.md` after Human Gate 1 |
-| Notebook ID | `7a58801e-4e0b-493a-9593-2fa00b0c3247` (`myrookagency@gmail.com`) |
+| Draft path | `drafts/how-ai-search-engines-retrieve-and-cite-sources.md` after Human Gate 1 |
+| Notebook ID | `7a58801e-4e0b-493a-9593-2fa00b0c3247` (historical example; access is account-specific) |
 
 ## Editorial question
 
@@ -51,8 +51,8 @@ What observable evidence tells a brand whether an AI citation gap is caused by i
 | S-008 | Evaluating Verifiability in Generative Search Engines | Stanford CRFM / arXiv | Peer-reviewed research preprint | https://arxiv.org/abs/2304.09848 | 2023-04-19 | 2026-10-21 | 2 | `0a7d8ae3-302c-411c-80be-2b3c23b29bdf` | Historic system audit; supports the distinction between citation presence and support, not current platform rates. |
 | S-009 | What Drives AI Citations? Content, Retrieval and Model Knowledge in GEO | arXiv | 2026 preprint | https://arxiv.org/abs/2610.15033 | 2026-10-10 | 2026-10-21 | 2 | `1f56640d-efab-447e-9c90-9198c5223322` | Useful current evidence on retrieval and query-page match; English-US/API and observational limits. Treat as internal research unless competitor-link review clears it. |
 | S-010 | From Citation Selection to Citation Absorption | arXiv | Pre-submission measurement draft | https://arxiv.org/abs/2604.25707 | 2026-04-28 | 2026-10-21 | 3 | `33cbdf11-9457-4e7a-ba9a-2fe70db33d66` | Framework and hypothesis generator only; no causal prescriptions. |
-| S-011 | Findrix product core description | Findrix | Internal canonical source | `SMM/articles/canon/product-core-description.md` | 2026-09-28 collection | 2026-10-21 | 1 internal | not uploaded | Product capabilities and public-claim restrictions. |
-| S-012 | Findrix product methodology | Findrix | Internal canonical source | `SMM/articles/canon/product-methodology.md` | Current internal canon | 2026-10-21 | 1 internal | not uploaded | Measurement and repeated-testing constraints. |
+| S-011 | Findrix product core description | Findrix | Internal canonical source | `canon/product-core-description.md` | 2026-09-28 collection | 2026-10-21 | 1 internal | not uploaded | Product capabilities and public-claim restrictions. |
+| S-012 | Findrix product methodology | Findrix | Internal canonical source | `canon/product-methodology.md` | Current internal canon | 2026-10-21 | 1 internal | not uploaded | Measurement and repeated-testing constraints. |
 
 ## Real-material inventory
 

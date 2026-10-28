@@ -43,7 +43,7 @@ This matters when reviewing ChatGPT incorrect information. “ChatGPT said it”
 
 The output of Step 1 is one sentence: **The answer states X; the current authoritative source states Y.** Attach the unchanged question and the baseline runs.
 
-![Verify the claim: same question, same engine and repeated runs](banners/fix-incorrect-ai-brand-information/01-verify-the-claim.png)
+![Verify the claim: same question, same engine and repeated runs](../banners/fix-incorrect-ai-brand-information/preview/01-verify-the-claim.png)
 
 ## Step 2. Trace the incorrect information to its source
 
@@ -79,7 +79,7 @@ This is the central decision. The same wrong answer can require six different in
 | A relevant crawler cannot reach the corrected page | Crawler access | Check the correct user agent, official IP ranges, WAF and server responses |
 | No source is shown or answers point to different versions | Unknown or mixed evidence | Expand measurement and do not assign a cause yet |
 
-![Fix the evidence surface: owned page, third-party source, index or crawler](banners/fix-incorrect-ai-brand-information/02-fix-the-evidence-surface.png)
+![Fix the evidence surface: owned page, third-party source, index or crawler](../banners/fix-incorrect-ai-brand-information/preview/02-fix-the-evidence-surface.png)
 
 ### Your own page contains the old fact
 
@@ -141,7 +141,7 @@ An illustrative record for the Salesforce example might look like this:
 | Visible source | Old comparison page | Current integration page |
 | Status | Reproducible error | Improved, not fully resolved |
 
-![Recheck the same test after correction and discovery](banners/fix-incorrect-ai-brand-information/03-recheck-the-same-test.png)
+![Recheck the same test after correction and discovery](../banners/fix-incorrect-ai-brand-information/preview/03-recheck-the-same-test.png)
 
 These illustrative figures explain the method; they are not product-performance data or a universal threshold.
 

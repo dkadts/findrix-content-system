@@ -10,14 +10,14 @@ Use the hosted Ahrefs MCP server when the AI client exposes it:
 
 `https://api.ahrefs.com/mcp/mcp`
 
-Use only the official remote server. Select the needed Keywords Explorer, SERP Overview and Content Helper tools through the connected agent; do not filter tool groups by adding query parameters to the server URL. Do not build a custom HTTP or JSON-RPC bridge around the MCP endpoint. Ahrefs documents the MCP endpoint as an agent connection rather than a general-purpose programmatic API.
+Use only the official remote server. The project limits advertised tools with Ahrefs' supported `tools` query parameter: `keywords-explorer`, `serp-overview` and `content-helper`. Do not build a custom HTTP or JSON-RPC bridge around the MCP endpoint.
 
 For a manually generated MCP key, store it locally as `AHREFS_MCP_TOKEN` in `SMM/articles/.env`. The Codex MCP configuration sends it as a Bearer token. Do not reuse the variable name `AHREFS_API_KEY`: that name is reserved for the direct API v3 fallback.
 
 Start an article-scoped Codex session that loads the local secret:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/start_articles_codex.ps1
+powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent codex
 ```
 
 ### Fallback: Ahrefs API v3

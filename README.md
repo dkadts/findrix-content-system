@@ -1,84 +1,91 @@
 # Findrix Content System
 
-Переносимая система для исследовательских статей Findrix и постов основателя в LinkedIn. Она разделяет достоверность, глубину исследования, редакционную логику, голос автора и визуальное производство, а также сохраняет два обязательных этапа человеческого контроля.
+Переносимая система для статей Findrix и LinkedIn-постов Иосифа. Работает в Codex, Claude Code, Gemini CLI и других AI-агентах, которые умеют читать локальные инструкции и вызывать MCP.
 
-## Что умеет система
+## Быстрый запуск
 
-- исследовать тему через первичные источники и реальные материалы;
-- использовать NotebookLM для поиска и синтеза, не подменяя им доказательства;
-- собирать и очищать Ahrefs-ключи после утверждения структуры;
-- готовить topic package до написания текста;
-- писать статьи и LinkedIn-посты только после Human Gate 1;
-- проверять факты, продуктовые утверждения и человеческий голос перед релизом;
-- создавать фирменные баннеры и ограниченное число намеренно бытовых мемных визуалов;
-- публиковать утверждённые материалы в Notion, сохраняя Markdown источником истины.
-
-## Быстрый старт
-
-1. Клонируйте репозиторий и откройте его корень в Codex, Claude Code, Gemini CLI или другом агенте.
-2. Прочитайте [`SETUP.md`](SETUP.md) и подключите нужные сервисы.
-3. Скопируйте `.env.example` в `.env`; реальные токены никогда не коммитьте.
-4. Для статьи попросите агента использовать `findrix-article-pipeline`.
-5. Для LinkedIn-постов Иосифа используйте `findrix-content-pipeline`.
-6. Остановитесь на Human Gate 1 и утвердите структуру.
-7. После черновика остановитесь на Human Gate 2 и утвердите финальный текст.
-
-Главный article skill проведёт нового пользователя последовательно: research → outline → Human Gate 1 → keywords → draft → review → Human Gate 2 → visuals and publishing.
+1. Откройте папку `SMM/articles/` как корень проекта.
+2. Скопируйте `.env.example` в `.env` и добавьте только нужные локальные ключи.
+3. Подключите сервисы по [`SETUP.md`](SETUP.md).
+4. Запустите проверку:
 
 ```powershell
-Copy-Item .env.example .env
 powershell -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
+powershell -ExecutionPolicy Bypass -File scripts/validate_repository.ps1
 ```
 
-## Главный процесс
+5. Запустите AI-агента из корня проекта:
 
-> проблема читателя → исследовательский дизайн → реальные материалы → доказательства → неочевидные выводы → редакционный тезис → reader journey → Human Gate 1 → Ahrefs → текст → редактура → Human Gate 2 → релиз → визуалы → Notion
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent codex
+```
 
-## Ключевые каталоги
+Для Claude Code замените `codex` на `claude`, для Gemini CLI — на `gemini`.
+
+## Как написать статью
+
+Передайте агенту тему и команду: `Используй findrix-article-pipeline`.
+
+1. Система формулирует проблему читателя и исследовательский вопрос.
+2. Собирает первичные источники, реальные материалы и evidence ledger.
+3. Находит неочевидные выводы, тезис и reader journey.
+4. Создаёт topic package в `topics/<slug>.md`.
+5. Останавливается на **Human Gate 1** — человек утверждает структуру.
+6. Собирает Ahrefs-ключи, удаляет смысловые дубли и оставляет 5–12 рабочих фраз, максимум 15.
+7. Пишет черновик в `drafts/<slug>.md` только по утверждённой структуре.
+8. Проверяет факты, продуктовые утверждения, логику и человеческий голос.
+9. Останавливается на **Human Gate 2** — человек утверждает текст.
+10. Готовит финал, три визуала и при явном разрешении публикует материалы в Notion/Figma.
+
+Главный skill: [`skills/findrix-article-pipeline/SKILL.md`](skills/findrix-article-pipeline/SKILL.md).
+
+## Как написать LinkedIn-посты
+
+Передайте агенту период, частоту публикаций и команду: `Используй findrix-content-pipeline`.
+
+Skill использует актуальный industry radar, TOV Иосифа, проверку повторов, контент-сетку и визуальный баланс. Результаты сохраняются в `linkedin/yosif/`.
+
+## Сервисы
+
+| Сервис | Для чего | Обязателен |
+|---|---|---|
+| NotebookLM | Поиск и синтез по загруженным источникам | Для полного research stage |
+| Ahrefs MCP | Сбор поисковых ключей и SERP-данных | Для article keyword stage |
+| Notion MCP | Публикация topic package и draft | Только для публикации |
+| Figma MCP | Создание редактируемых баннеров | Только для Figma-производства |
+| GitHub CLI | Публикация и совместная работа с репозиторием | Только для GitHub |
+
+Точные команды подключения: [`SETUP.md`](SETUP.md).
+
+## Папки проекта
 
 | Путь | Назначение |
 |---|---|
-| `system/` | Канонические редакционные, исследовательские и производственные правила |
-| `canon/` | Проверенные сведения о продукте, аудитории и TOV |
-| `skills/` | Канонические переносимые skills и скрипты |
-| `.agents/skills/` | Адаптеры skills для Codex и совместимых Agent Skills клиентов |
-| `.claude/skills/` | Адаптеры skills для Claude Code |
-| `research/` | Досье, evidence ledger и журналы NotebookLM |
-| `topics/` | Утверждённые topic packages после Human Gate 1 |
-| `keywords/` | Ahrefs-выгрузки и очищенные writing sets |
-| `drafts/` | Рабочие тексты до Human Gate 2 |
-| `final/` | Утверждённые релизные Markdown-файлы |
-| `linkedin/yosif/` | Сетки, карточки, посты и визуалы Иосифа |
-| `banners/` | Article banner briefs, SVG-источники и PNG-экспорты |
+| `system/` | Правила research, editorial, writing, release и visuals |
+| `canon/` | Проверенные продуктовые факты, аудитория и TOV |
+| `skills/` | Канонические skills и скрипты |
+| `.agents/skills/` | Адаптеры для Codex и Agent Skills-клиентов |
+| `.claude/skills/` | Адаптеры для Claude Code |
+| `strategy-sources/` | Внутренние источники тем |
+| `research/` | Research dossier, evidence ledger и NotebookLM-логи |
+| `topics/` | Утверждённые структуры после Human Gate 1 |
+| `keywords/` | Сырые Ahrefs-данные и очищенный writing set |
+| `drafts/` | Черновики до Human Gate 2 |
+| `final/` | Утверждённые Markdown-файлы |
+| `banners/` | Brief, SVG и preview баннеров, включая примеры |
+| `linkedin/yosif/` | Контент-сетки, посты и визуалы Иосифа |
+| `reels/` | Сохранённый пример сценария короткого видео |
+| `scripts/` | Запуск, bootstrap и валидация проекта |
 
-## Поддерживаемые агенты
+Скрытые папки `.codex/`, `.github/`, `.agents/` и `.claude/` нужны для переносимости между агентами. Локальные `.tools/`, `models/`, `.tmp-*` и `.env` не входят в Git.
 
-| Агент | Автоматический контекст | Skills |
-|---|---|---|
-| Codex | `AGENTS.md`, `.codex/config.toml` | `.agents/skills/` |
-| Claude Code | `CLAUDE.md` | `.claude/skills/` |
-| Gemini CLI | `GEMINI.md` | Канонические `skills/` по ссылкам из контекста |
-| GitHub Copilot | `.github/copilot-instructions.md`, `AGENTS.md` | Канонические `skills/` по ссылкам |
-| Другие модели | `AI_WORKFLOW.md` | Передайте нужный `skills/*/SKILL.md` в контекст |
+## Правила
 
-Все адаптеры ссылаются на одну каноническую методологию. Не редактируйте несколько копий правил вручную.
-
-## Правила безопасности
-
-- Не коммитьте `.env`, OAuth cookies, NotebookLM `storage_state.json` или MCP-токены.
-- Не публикуйте материал без двух Human Gates.
-- NotebookLM — инструмент синтеза, а не источник.
+- NotebookLM помогает искать материал, но не считается источником.
 - Ahrefs не меняет утверждённый тезис без возврата к Human Gate 1.
-- Внешние публикации, перезапись Notion/Figma и push требуют явного разрешения человека.
-- Репозиторий рекомендуется держать приватным: он содержит неопубликованные материалы и внутренний канон.
+- Черновик использует только очищенный `keywords-writing-set.csv`, а не весь экспорт Ahrefs.
+- Markdown-файлы в репозитории — источник истины; Notion и Figma — рабочие поверхности.
+- Не коммитьте токены, cookies, OAuth state, локальные модели и клиентские данные.
+- Репозиторий должен оставаться приватным, пока внутренние материалы не разрешены к публикации.
 
-## Документация
-
-- [`SETUP.md`](SETUP.md) — установка агентов и подключение сервисов
-- [`AI_WORKFLOW.md`](AI_WORKFLOW.md) — универсальный контракт для любой модели
-- [`system/README.md`](system/README.md) — подробная карта производственного процесса
-- [`CONTRIBUTING.md`](CONTRIBUTING.md) — правила совместной работы
-
-## Опубликованный референс
-
-[How Kinescope Increased Its AI Visibility By Fixing Content It Already Had](https://www.findrix.ai/blog/how-kinescope-increased-its-ai-visibility) — 4 сентября 2026 года.
+Подробный модель-независимый контракт: [`AI_WORKFLOW.md`](AI_WORKFLOW.md).

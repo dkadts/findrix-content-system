@@ -11,7 +11,7 @@
 | Audience | In-house SEO/GEO leads, brand and product marketers, and agencies accountable for AI visibility reporting. |
 | Why now | Current vendors use the same labels for materially different calculations, while LLM answers and prompt portfolios introduce sampling variation. |
 | Intended action | Audit an existing report with the proposed checklist; keep or replace the metric based on its decision fit; create a new baseline after material methodology changes. |
-| Draft path | `SMM/articles/research/ai-share-of-voice-defensible-methodology/article-draft.md` until Human Gate 2; release path is `SMM/articles/final/ai-share-of-voice-defensible-methodology.md` |
+| Draft path | `SMM/articles/drafts/ai-share-of-voice-defensible-methodology.md` until Human Gate 2; release path is `SMM/articles/final/ai-share-of-voice-defensible-methodology.md` |
 | Notebook ID | `73fa9c8e-8123-4673-9913-91f978b1d8ea` (`myrookagency@gmail.com`) |
 
 ## Editorial question

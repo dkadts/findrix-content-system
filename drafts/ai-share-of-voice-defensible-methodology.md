@@ -24,7 +24,7 @@ Tracked-brand mention share reports **50%**:
 
 The answers did not change. The denominator did. The first result describes inclusion across a prompt portfolio. The second describes competitive prominence among selected brands. Neither measures audience reach or market share.
 
-![The same AI answers produce different Share of Voice percentages when the denominator changes](../../banners/ai-share-of-voice-defensible-methodology/01-same-answers-different-denominator.png)
+![The same AI answers produce different Share of Voice percentages when the denominator changes](../banners/ai-share-of-voice-defensible-methodology/preview/01-same-answers-different-denominator.png)
 
 Current tools use both approaches. Peec separates response visibility from mention share, while Scrunch calculates against a tracked competitive set. Ahrefs uses estimated-impression weighting. Semrush publishes a normalized AI Visibility Score as a directional index.
 
@@ -50,7 +50,7 @@ The question of how to measure AI Share of Voice has no useful answer until the 
 | Tracked-brand mention share | What share of all tracked-brand mentions belonged to the brand? | Competitive prominence inside a fixed prompt and competitor set | Actual audience reach |
 | Search-weighted exposure | What share of modeled exposure belonged to the brand after applying demand weights? | Directional exposure modeling | Measured AI impressions or prompt frequency |
 
-![Response visibility, mention share and modeled exposure support different claims](../../banners/ai-share-of-voice-defensible-methodology/02-three-methods-three-claims.png)
+![Response visibility, mention share and modeled exposure support different claims](../banners/ai-share-of-voice-defensible-methodology/preview/02-three-methods-three-claims.png)
 
 Response visibility is easy to inspect because the answers sit behind the percentage. Its limit is the prompt portfolio: a narrow set produces a narrow claim.
 
@@ -97,7 +97,7 @@ A stable chart can therefore be methodologically broken. If its prompt set, comp
 
 Before accepting a reported percentage, ask seven questions:
 
-![Audit the prompts, competitors, engines, repeats and method version behind the metric](../../banners/ai-share-of-voice-defensible-methodology/03-audit-the-measurement-design.png)
+![Audit the prompts, competitors, engines, repeats and method version behind the metric](../banners/ai-share-of-voice-defensible-methodology/preview/03-audit-the-measurement-design.png)
 
 1. What decision will this number support: inclusion, competitive prominence, modeled exposure or an internal trend?
 2. What exactly is the numerator: answers, mentions, citations, estimated impressions or a composite score?

@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | Editorial status | READY FOR HUMAN REVIEW |
-| Draft path | `SMM/articles/research/ai-share-of-voice-defensible-methodology/article-draft.md` |
+| Draft path | `SMM/articles/drafts/ai-share-of-voice-defensible-methodology.md` |
 | Public body characters | 10,521 including spaces; sources and internal appendices excluded |
 | Human reviewer | |
 | Review date | |

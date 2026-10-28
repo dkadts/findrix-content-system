@@ -1,6 +1,6 @@
 # Findrix article system entry point
 
-This file is the portable entry point for writing a Findrix article. The former monolithic guide was split so editorial, research, SEO, writing and release rules do not compete. Its archived snapshot remains at `system/archive/01_article-writing-guide-v1.md`.
+This file is the portable entry point for writing a Findrix article. The former monolithic guide was split so editorial, research, SEO, writing and release rules do not compete.
 
 ## Required reading order
 

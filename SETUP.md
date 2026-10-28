@@ -1,130 +1,97 @@
-# Setup and service connections
+# Подключение сервисов
 
-The repository contains no credentials. Every teammate authenticates locally with the accounts and permissions assigned to them.
+Все команды выполняются из корня `SMM/articles/`. Секреты хранятся только локально.
 
-## 1. Prerequisites
+## 1. Базовая настройка
 
-Required:
-
-- Git;
-- PowerShell 7 on Windows or Bash on macOS/Linux;
-- Python 3.11 or 3.12;
-- at least one supported agent: Codex, Claude Code, Gemini CLI or GitHub Copilot.
-
-Recommended:
-
-- GitHub CLI `gh`;
-- Node.js 20+ for MCP-compatible clients;
-- Figma desktop or browser access when producing collaborative visuals.
-
-Run the non-destructive environment check:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
-```
-
-## 2. Local environment file
+Нужно установить Git, Python 3.11+ и хотя бы один AI-клиент: Codex, Claude Code или Gemini CLI.
 
 ```powershell
 Copy-Item .env.example .env
+powershell -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
 ```
 
-Fill only the services you use. `.env` is ignored by Git. Never paste tokens into Markdown, agent prompts, committed MCP files or screenshots.
+Заполните `.env` только нужными значениями. Файл уже исключён из Git.
 
-## 3. Codex
+## 2. AI-клиенты
 
-Open the repository root so Codex discovers `AGENTS.md`, `.agents/skills/` and `.codex/config.toml`.
+### Codex
 
-```powershell
-codex -C .
-```
-
-To load `.env` and start Codex on Windows:
+Codex автоматически читает `AGENTS.md`, `.agents/skills/` и `.codex/config.toml`.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent codex
 ```
 
-## 4. Claude Code
+### Claude Code
 
-Claude Code reads `CLAUDE.md` and `.claude/skills/` from the project. Install and authenticate Claude Code, then run:
-
-```powershell
-claude
-```
-
-Use a local untracked `.mcp.json` for project MCP servers. Copy `.mcp.json.example`, replace placeholders locally and confirm the file remains ignored.
-
-## 5. Gemini CLI
-
-Gemini CLI reads `GEMINI.md`. Start it from the repository root:
+Claude Code читает `CLAUDE.md` и `.claude/skills/`.
 
 ```powershell
-gemini
+powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent claude
 ```
 
-The canonical skills remain under `skills/`. If the client does not discover Agent Skills automatically, explicitly ask it to read the matching `SKILL.md` before acting.
+Для проектных MCP скопируйте `.mcp.json.example` в `.mcp.json`, подставьте значения локально и не коммитьте файл.
 
-## 6. Other AI models
+### Gemini CLI
 
-Provide these files as project context:
+Gemini CLI читает `GEMINI.md`.
 
-1. `AI_WORKFLOW.md`;
-2. the selected `skills/<name>/SKILL.md`;
-3. only the rulebooks and canon files referenced by that skill.
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent gemini
+```
 
-The workflow does not depend on one model vendor. Tool names may differ, but evidence boundaries, output paths and human gates remain unchanged.
+Если клиент не обнаруживает skills автоматически, явно попросите его прочитать нужный `skills/<name>/SKILL.md`.
 
-## 7. NotebookLM
+### Другие модели
 
-NotebookLM is connected through the community `notebooklm-py` CLI and repository skill, not through a committed password or cookie file.
+Передайте модели `AI_WORKFLOW.md`, нужный `skills/<name>/SKILL.md` и только указанные в нём rulebooks/canon. Human Gates и пути вывода менять нельзя.
 
-Install in an isolated environment:
+## 3. NotebookLM
+
+NotebookLM нужен для поиска и синтеза по источникам. Его ответы не заменяют первоисточники.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install "notebooklm-py[browser]"
-```
-
-Create a named work profile and authenticate interactively in the browser:
-
-```powershell
 notebooklm profile create findrix
 notebooklm -p findrix login
 notebooklm -p findrix auth check --test --json
 notebooklm -p findrix list --json
 ```
 
-Rules:
+Используйте свой разрешённый Google-аккаунт. Профили и `storage_state.json` находятся вне репозитория и не должны копироваться коллегам.
 
-- each teammate logs into their own authorized Google account;
-- never copy `storage_state.json` into the repository;
-- use explicit notebook UUIDs in automation;
-- save useful queries and synthesis in the article research log;
-- resolve every claim to the original source before publication.
-
-If authentication expires:
+Если сессия истекла:
 
 ```powershell
 notebooklm -p findrix auth refresh
 notebooklm -p findrix auth check --test --json
 ```
 
-## 8. Ahrefs
+## 4. Ahrefs MCP — сбор ключевых слов
 
-Preferred connection: official hosted Ahrefs MCP with `keywords-explorer`, `serp-overview` and `content-helper`.
+1. В Ahrefs откройте `Account Settings → API keys` и создайте именно **MCP key**.
+2. Запишите его в локальный `.env`:
 
-Add `AHREFS_MCP_TOKEN` to `.env`. Codex reads the project configuration from `.codex/config.toml` when started through `scripts/start_agent.ps1`.
+```text
+AHREFS_MCP_TOKEN=
+```
 
-For another MCP client configure:
+3. Запустите Codex через `scripts/start_agent.ps1`, чтобы переменная попала в процесс.
+4. В MCP-списке клиента убедитесь, что сервер `ahrefs` подключён и доступны группы `keywords-explorer`, `serp-overview`, `content-helper`.
+5. Сначала сохраните полный экспорт в `keywords/<slug>/`, затем выполните смысловую дедупликацию. В текст разрешено передавать только 5–12 ключей, максимум 15.
 
-- URL: `https://api.ahrefs.com/mcp/mcp?tools=keywords-explorer,serp-overview,content-helper`
-- Authorization: bearer token from local environment variable `AHREFS_MCP_TOKEN`
+Проектный endpoint:
 
-Never commit the resolved header or token. Verify connection by listing the Ahrefs tools before topic research.
+```text
+https://api.ahrefs.com/mcp/mcp?tools=keywords-explorer,serp-overview,content-helper
+```
 
-Fallback direct API collection uses `AHREFS_API_KEY`:
+Для другого MCP-клиента используйте Streamable HTTP и заголовок `Authorization: Bearer <AHREFS_MCP_TOKEN>`. Не коммитьте заполненный заголовок.
+
+Fallback через Ahrefs API v3 использует отдельный `AHREFS_API_KEY`:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts/collect_ahrefs_keywords.ps1 `
@@ -133,14 +100,15 @@ powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts
   -OutputDirectory keywords/<slug>
 ```
 
-## 9. Notion
+Полная методология очистки: [`system/03-keyword-research-ahrefs.md`](system/03-keyword-research-ahrefs.md).
 
-Notion uses OAuth. Do not store an OAuth token in `.env`.
+## 5. Notion MCP
+
+Notion использует OAuth; токен в `.env` не нужен.
 
 Codex:
 
 ```powershell
-codex mcp add notion --url https://mcp.notion.com/mcp
 codex mcp login notion
 ```
 
@@ -150,33 +118,47 @@ Claude Code:
 claude mcp add --transport http notion https://mcp.notion.com/mcp
 ```
 
-Authorize the account that has access to the required Findrix workspace. Set `NOTION_ARTICLES_PARENT_PAGE_URL` locally, verify the exact parent title and search for duplicate pages before creating anything.
+Затем откройте `/mcp` в Claude Code и завершите OAuth. Авторизуйте аккаунт с доступом к нужному workspace. Перед созданием страницы агент обязан проверить точный parent и отсутствие дубля.
 
-## 10. Figma
+## 6. Figma MCP
 
-Use the official Figma MCP/plugin connection supported by the active agent client. The production file is configured in `system/08-article-visuals.md`.
+Рекомендуемый remote endpoint:
 
-- authenticate the account with edit access;
-- verify the `Banners` page is visible and editable;
-- keep layered SVG files in the repository as portable sources;
-- never store Figma or Google credentials in this repository;
-- do not treat a browser login as proof that the agent's MCP connection uses the same account.
+```text
+https://mcp.figma.com/mcp
+```
 
-## 11. GitHub
+Codex:
 
-Authenticate locally:
+```powershell
+codex mcp login figma
+```
+
+Claude Code:
+
+```powershell
+claude mcp add --transport http figma https://mcp.figma.com/mcp
+```
+
+Затем завершите OAuth через `/mcp`. Аккаунт должен иметь edit access к Findrix UI Kit и странице `Banners`. Для записи вне Drafts обычно нужен Full seat. Вход в Figma в обычном браузере не означает, что MCP использует тот же аккаунт.
+
+Если remote MCP недоступен, Figma desktop MCP можно включить в Dev Mode; локальный endpoint — `http://127.0.0.1:3845/mcp`. Desktop MCP не является равноценной заменой для записи на canvas.
+
+## 7. GitHub
 
 ```powershell
 gh auth login --web
 gh auth status
 ```
 
-Use a private repository unless the internal canon, unpublished drafts and interview-derived material have been approved for public release.
+Используйте private repository, пока внутренний canon, интервью, черновики и стратегия не разрешены к публичному доступу.
 
-## 12. Verification
+## 8. Финальная проверка
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/validate_repository.ps1
 ```
 
-The validator checks required files, forbidden tracked paths and skill manifests. It does not validate editorial quality or replace human review.
+Проверка должна завершиться без отсутствующих файлов, запрещённых tracked paths и невалидных skill manifests.
+
+Официальные справки: [Ahrefs MCP](https://docs.ahrefs.com/en/mcp/docs/introduction), [Notion MCP](https://developers.notion.com/guides/mcp/get-started-with-mcp), [Figma MCP](https://help.figma.com/hc/en-us/articles/39216419318551-Get-started-with-the-Figma-MCP-server), [notebooklm-py](https://github.com/teng-lin/notebooklm-py).

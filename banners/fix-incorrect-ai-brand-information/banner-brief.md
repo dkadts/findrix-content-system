@@ -1,6 +1,6 @@
 # Banner set: fix-incorrect-ai-brand-information
 
-- Source: `SMM/articles/04_article_fix-incorrect-ai-brand-information.md`
+- Source: `SMM/articles/drafts/fix-incorrect-ai-brand-information.md`
 - Scope: three banners
 - Format: editable layered SVG plus PNG preview
 - Fonts: Inter and JetBrains Mono

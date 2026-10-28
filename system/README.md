@@ -146,7 +146,7 @@ powershell -ExecutionPolicy Bypass -File skills/findrix-article-pipeline/scripts
 Start Codex with the Ahrefs MCP token loaded from `.env`:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File SMM/articles/skills/findrix-article-pipeline/scripts/start_articles_codex.ps1
+powershell -ExecutionPolicy Bypass -File scripts/start_agent.ps1 -Agent codex
 ```
 
 After the full draft exists, scaffold its layered banner project:

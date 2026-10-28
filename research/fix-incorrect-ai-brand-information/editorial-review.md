@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | Editorial status | DRAFT |
-| Draft path | `SMM/articles/04_article_fix-incorrect-ai-brand-information.md` |
+| Draft path | `SMM/articles/drafts/fix-incorrect-ai-brand-information.md` |
 | Public body characters | 10970 |
 | Human reviewer | |
 | Review date | |

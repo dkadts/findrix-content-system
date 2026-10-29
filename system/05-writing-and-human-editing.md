@@ -10,9 +10,9 @@ This document owns prose, voice, rhythm and the second mandatory human review. I
 
 ## Length budget
 
-- Default target: about 10,000 characters including spaces for the public body, from the title through the conclusion.
-- Working range: 9,000-11,000 characters. Sources, the facts appendix and the publication checklist are excluded.
-- Hard ceiling: 12,000 characters unless Human Gate 1 explicitly approves a longer comparison or research format.
+- Range: 10,000-20,000 characters including spaces for the public body, from the title through the conclusion. Sources, image captions, the facts appendix and the publication checklist are excluded.
+- Pick the target at Human Gate 1 by format and depth: a focused practical article usually needs 10,000-12,000; a research article or a comparison may use up to 20,000.
+- Length follows the material. Do not pad a short subject to reach a number, and do not cut verified findings only to stay near 10,000.
 - Count characters before Human Gate 2. If the draft is long, cut repeated explanations, secondary examples and duplicated framework language before cutting the main argument or practical artifact.
 
 ## Practical examples
@@ -36,6 +36,10 @@ When the outline approves a running example, treat it as one accumulating situat
 - keep observed category data and illustrative company details visibly separate.
 
 The example should let the reader see the decision logic operate over time, not decorate each section with a new scenario.
+
+## TL;DR
+
+Every article has a TL;DR directly under the H1. It is 2-4 sentences, answers the question in the title in plain words and contains the article's strongest supported finding. On the blog it is rendered as the `blog-tldr` block. It is mandatory for every format.
 
 ## Opening gate
 
@@ -102,6 +106,17 @@ The default voice is a colleague who has already done the checking:
 - clear about observed fact versus interpretation.
 
 Human writing shows selection and judgement. It does not explain every adjacent fact.
+
+### Plain language
+
+Explain hard things in simple words. The reader is a marketer, not a researcher.
+
+- Define a technical term the first time it appears, in one short clause.
+- One idea per sentence. Split sentences that carry two claims.
+- Say what a number means for the reader right after the number.
+- Prefer a concrete example over an abstract description.
+- Translate study language: "within-website variation explained" becomes "explained about 32% of which pages were cited".
+- If a paragraph needs re-reading to be understood, rewrite it or turn it into a visual.
 
 ## Anti-template rules
 

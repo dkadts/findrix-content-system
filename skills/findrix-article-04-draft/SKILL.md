@@ -23,7 +23,7 @@ Read `../../system/05-writing-and-human-editing.md`, the approved topic package,
 5. Place evidence beside the claim it supports and preserve limitations.
 6. Add Findrix only in its approved role after explaining the manual process.
 7. Use keywords naturally without adding unsupported sections.
-8. Target approximately 10,000 public-body characters unless the approved outline requires otherwise.
+8. Target the length approved at Gate 1, within 10,000-20,000 public-body characters. Open with a TL;DR under the H1, write in plain language and keep research articles free of action plans.
 
 ## Output and handoff
 

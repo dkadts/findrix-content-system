@@ -9,7 +9,8 @@
 | Human reviewer | |
 | Approval date | |
 | Article slug | |
-| Body target | About 10,000 characters including spaces |
+| Format | Practical / Research |
+| Body target | 10,000-20,000 characters including spaces, chosen by format |
 | Length exception | No |
 
 ## Reader problem

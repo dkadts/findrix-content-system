@@ -8,7 +8,17 @@ A Findrix article must help a real buyer:
 
 - make one decision;
 - diagnose one situation; or
-- complete one meaningful piece of work.
+- complete one meaningful piece of work; or
+- understand how something works, when that understanding changes how they read data or spend effort.
+
+### Practical or research format
+
+Not every article is a guide. Choose the format at Human Gate 1 and record it in the outline:
+
+- **Practical:** helps the reader decide or act. Uses a diagnostic action map, worked examples and concrete next steps.
+- **Research:** explains a mechanism or what the evidence shows. It does not need an action map, a step-by-step guide or a "what to do" section. Its value is a clear explanation, verified findings and their limits.
+
+Do not turn a research article into a checklist to make it look useful. Keep a research article's Findrix section to how the product shows the mechanism, not a plan of actions.
 
 Before research, write the reader problem in one sentence:
 

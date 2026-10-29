@@ -1,0 +1,122 @@
+# Retrieval research, 2026-10-29
+
+Supports the engine-by-engine refresh (see `research-dossier.md` → "Refresh 2026-10-29"). Collected 2026-10-29 from official documentation and research papers. Quotes came through a summarizing fetch tool and were capped at about 125 characters; recheck any quote on the live page before using it verbatim in the article.
+
+Evidence tiers:
+- **A** — the official page was opened and the quote taken from it.
+- **B** — wording comes only from search snippets of an official page that returned HTTP 403; it needs a manual browser check before use.
+
+## Sources added
+
+| ID | Title | Publisher | URL | Date | Tier |
+|---|---|---|---|---|---|
+| S-016 | AI Mode launch post | Google | https://blog.google/products/search/ai-mode-search/ | 2025-03-05 | A |
+| S-017 | AI Mode I/O 2025 update | Google | https://blog.google/products/search/google-search-ai-mode-update/ | 2025-05-20 | A |
+| S-003 | Guide to optimizing for generative AI features (rechecked) | Google Search Central | https://developers.google.com/search/docs/fundamentals/ai-optimization-guide | 2026-07-10 | A |
+| S-018 | Google common crawlers (Google-Extended) | Google Search Central | https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers | 2026-10-15 | A |
+| S-019 | More ways to connect with the web from Search | Google | https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/ | 2026-10-15 | A |
+| S-020 | Gemini 3.1 Flash-Lite model page | Google AI for Developers | https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite | 2026-10-29 | A |
+| S-002 | Searching the web with ChatGPT | OpenAI | https://help.openai.com/en/articles/9237897-chatgpt-search | not visible | B |
+| S-021 | ChatGPT search for Enterprise and Edu | OpenAI | https://help.openai.com/en/articles/10093903-chatgpt-search-for-enterprise-and-edu | not visible | B |
+| S-001 | Overview of OpenAI crawlers (rechecked) | OpenAI | https://developers.openai.com/api/docs/bots | no date | A |
+| S-022 | Architecting and evaluating an AI-first search API | Perplexity | https://www.perplexity.ai/hub/blog/architecting-and-evaluating-an-ai-first-search-api | 2025-09-25 | A |
+| S-023 | Perplexity bots | Perplexity | https://docs.perplexity.ai/guides/bots | no date | A |
+| S-024 | How does Perplexity work | Perplexity | https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work | no date | A |
+| S-009 | What Drives AI Citations? (Chen & Koudas) | arXiv 2610.15033 | https://arxiv.org/abs/2610.15033 | 2026-10-10 | preprint |
+| S-025 | Cited-domain overlap with Google top-10 (Chen et al.) | arXiv 2601.16858, EDBT/ICDT 2026 Workshops | https://arxiv.org/abs/2601.16858 | 2026-05-16 v2 | workshop |
+| S-026 | Cited-source concentration (Allaham & Diakopoulos) | arXiv 2605.23684, AIES 2026 | https://arxiv.org/abs/2605.23684 | 2026-05-22 | peer-reviewed |
+| S-008 | Evaluating Verifiability in Generative Search Engines | arXiv 2304.09848, Findings of EMNLP 2023 | https://arxiv.org/abs/2304.09848 | 2023-10-23 | peer-reviewed |
+| S-027 | Citation faithfulness / post-rationalization (Wallat et al.) | arXiv 2412.18004 | https://arxiv.org/abs/2412.18004 | 2024-12-23 | preprint |
+| S-028 | Findrix product dossier | Findrix (internal) | attached in chat by Evgenia, file `findrix-dossier-2026-10-19.md`; not yet in repository | 2026-10-19 | internal |
+| S-029 | Findrix Radar and methodology pages | Findrix | https://www.findrix.ai/radar, https://www.findrix.ai/methodology | checked 2026-10-29 | public |
+
+## Claims by pipeline step
+
+### Step 1–2. Deciding to search and rewriting the prompt
+
+| ID | Claim | Source | Tier | Limitation |
+|---|---|---|---|---|
+| R-01 | ChatGPT may choose to search based on what the user asks, or the user can choose search manually. | S-002 | B | Decision logic undisclosed. |
+| R-02 | ChatGPT search typically rewrites the query into one or more targeted queries sent to search providers and may send further, more specific queries. | S-002 | B | Must be confirmed in a browser. |
+| R-03 | OpenAI API: the model chooses whether to search; reasoning models run agentic search, can open pages, search within pages and decide whether to keep searching. | S-013 | A | API, not the ChatGPT product. |
+| R-04 | Gemini API grounding: the model decides whether Google Search can improve the answer, then generates and executes one or more queries. | S-014 | A | API, not the Gemini app. |
+
+### Step 3. Query fan-out
+
+| ID | Claim | Source | Tier | Limitation |
+|---|---|---|---|---|
+| R-05 | AI Mode uses query fan-out, issuing multiple related searches concurrently across subtopics and multiple data sources, then combines the results. | S-016, S-017 | A | No query counts disclosed. |
+| R-06 | Deep Search uses the same fan-out technique and can issue hundreds of searches. | S-017 | A | Upper bound only. |
+| R-07 | Google defines fan-out as "a set of concurrent, related queries generated by the model to request more information"; AI Overviews and AI Mode may both use it. | S-003, S-004 | A | |
+| R-08 | Perplexity Pro Search plans multi-step questions and runs follow-up searches that build on earlier results. | Pro Search blog 2024-07-02, S-006 | A | 2024 wording; no query counts. |
+
+### Step 4. Retrieval: which pool each engine searches
+
+| ID | Claim | Source | Tier | Limitation |
+|---|---|---|---|---|
+| R-09 | Google's generative features retrieve pages from the Search index and are rooted in core Search ranking and quality systems. | S-003 | A | Only official statement naming index and ranking. |
+| R-10 | AI Mode also draws on the Knowledge Graph and shopping data (2025 launch wording). | S-016 | A | "Shopping Graph" is not the official term here. |
+| R-11 | Eligibility for Google AI features: indexed and snippet-eligible; no extra technical requirements, no special schema, no llms.txt or AI text files. | S-003, S-004 | A | Eligibility does not guarantee display. |
+| R-12 | Consumer ChatGPT search uses "third-party search providers" and partner content; OpenAI does not name Bing for consumer search in any page reached. | S-002, launch post 2024-10-31 | B | **Do not write "ChatGPT sends queries to Bing" as a general fact.** |
+| R-13 | OpenAI names Bing for ChatGPT search in Enterprise and Edu workspaces. | S-021 | B | Enterprise/Edu only; confirm manually. |
+| R-14 | OAI-SearchBot is OpenAI's search crawler; sites opted out of it are not shown in ChatGPT search answers; changes take about 24 hours. | S-001 | A | Page does not say "index". |
+| R-15 | GPTBot is the training crawler; ChatGPT-User handles user-initiated fetches, may ignore robots.txt and does not decide search inclusion. The three settings are independent. | S-001 | A | |
+| R-16 | Perplexity runs its own crawler (PerplexityBot) and its own index tracking over 200 billion unique URLs; the same infrastructure powers the answer engine. | S-022, S-023 | A | Self-reported, unaudited. |
+| R-17 | Perplexity retrieves and ranks at document and sub-document (span) level, combining lexical and semantic retrieval with multi-stage ranking. | S-022 | A | Search API description. |
+| R-18 | Google-Extended controls Gemini Apps / Vertex AI training and grounding use and "does not impact a site's inclusion in Google Search". | S-018 | A | The page does not name AI Overviews or AI Mode; "no effect on AIO/AI Mode" is inference. |
+| R-19 | Cited domains overlap little with Google top-10: mean Jaccard GPT-4o 4.0%, Gemini 2.5 Flash 11.1%, Perplexity Sonar Pro 15.2%. | S-025 | workshop | API models, template "top 10" queries. |
+
+### Step 5. Selection
+
+| ID | Claim | Source | Tier | Limitation |
+|---|---|---|---|---|
+| R-20 | No engine publishes its source-selection rules. | absence across S-001–S-024 | — | |
+| R-21 | Every page ChatGPT cited was in its own retrieved results (22,315 URLs); retrieval explained 32% of within-site citation variance, page properties 2.8%; only 43.8% of rank-1 retrieved pages were cited. | S-009 | preprint | Associations; US English; API replay. |
+| R-22 | Within a site, title and best-paragraph match to the question remain associated with citation; FAQ, schema, summary boxes, author boxes and speed look effective only across sites. | S-009 | preprint | ChatGPT-centric. |
+| R-23 | ChatGPT's ranking correlates more with embedding similarity (ρ = 0.20) than with BM25 keyword match (ρ = 0.08). | S-009 | preprint | Weak correlations. |
+| R-24 | About 10% of citation variation is day-to-day chance. | S-009 | preprint | Supports repeated runs. |
+| R-25 | Citations concentrate unevenly: Gini of cited domains ChatGPT 0.648, Gemini 0.595, Perplexity 0.563; the top 25 domains carry 23.8% of citations. | S-026 | peer-reviewed | Politics/health/environment queries, 2025. |
+
+### Step 6. Writing the answer and attaching links
+
+| ID | Claim | Source | Tier | Limitation |
+|---|---|---|---|---|
+| R-26 | OpenAI API: `url_citation` annotations carry `start_index` and `end_index` tying each citation to a span; inline citations must be visible and clickable. | S-013 | A | API. |
+| R-27 | OpenAI API: `sources` lists every URL consulted, often more than the inline citations. | S-013 | A | API. |
+| R-28 | Gemini API: `url_citation` annotations identify the cited text span; display is left to the developer. | S-014 | A | Field names changed; do not cite `groundingSupports`. |
+| R-29 | ChatGPT shows inline citations and a Sources control at the end of a response. | S-002 | B | UI names need a browser check. |
+| R-30 | Perplexity answers include numbered citations linking to original sources. | S-024 | A | |
+| R-31 | Google reports substantial increases in inline links within AI Mode and AI Overviews (Oct 2026). | S-019 | A | No counts. |
+| R-32 | In 2023 systems, 51.5% of generated sentences were fully supported by citations and 74.5% of citations supported their sentence. | S-008 | peer-reviewed | Historic systems; not current rates. |
+| R-33 | In lab RAG systems, up to 57% of citations lacked faithfulness ("post-rationalization"). | S-027 | preprint | Lab setting; worst case. |
+| R-34 | 47% of ChatGPT citations came from sites it names without searching; about 46% of brand mentions have no supporting cited page. | S-009 | preprint | Bridges to ghost citations and model memory. |
+
+### Findrix product facts (from S-028 unless noted)
+
+| ID | Claim | Status |
+|---|---|---|
+| P-01 | Site Check: 29 deterministic checks (crawler access, markup, content, speed), score 0–100. | live |
+| P-02 | AI Source Map: cited sites per niche, 9 source classes, reachability, competitor presence. | live |
+| P-03 | Ghost citations shown in AI Visibility (site cited, brand not named). | live |
+| P-04 | Fix Wrong Info with Checker and Data room. | live |
+| P-05 | Each engine measured and shown separately. | live |
+| P-06 | Query fan-out ("What engines searched"), per question by round, CSV export; Perplexity branch off. | **behind `FANOUT_ENABLED`, prod value unconfirmed — do not publish until confirmed** |
+| P-07 | "Retrieved but not cited" tracking. | **not built** |
+| P-08 | Core engines are read from the consumer answer page, with fallback to the official interface. | public methodology (S-029) |
+
+## Corrections to the proposed structure
+
+1. Block 4: "ChatGPT sends queries to Bing" is not supported for consumer ChatGPT. Use "third-party search providers (OpenAI names Bing for Enterprise and Edu)".
+2. Block 4: "AI Mode and Gemini search the Google index" holds for AI Mode (R-09). For the Gemini app no official description exists; only the Gemini API grounding (R-04, R-28) is documented.
+3. Block 6: the span-level link is documented for both the OpenAI and Gemini APIs, not only Gemini.
+4. Block 9: do not present Query fan-out as a live module until the prod flag is confirmed; state that Findrix does not show the retrieval step (P-07).
+5. Radar figures (C-016 and the additional figures in the proposed structure) are not on the public Radar or methodology pages; public pages show 74 markets, 9 industries, 115,189 answers and a 14–17 Oct 2026 window. A source export is required.
+
+## Unverified
+
+- Consumer Gemini app search and citation behavior.
+- Whether Google-Extended affects AI Overviews or AI Mode.
+- Current model behind AI Mode (only "custom Gemini 2.5", May 2025, is documented).
+- Gemini 3.1 Flash-Lite grounding support: the model page says supported, the grounding guide omits it.
+- A possible Search Console eligibility condition reported by the fetch summary of S-003; recheck manually.
+- All Tier B OpenAI help-center wording.

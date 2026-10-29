@@ -52,7 +52,7 @@ New users start with `findrix-article-pipeline`; it invokes the six numbered art
 15. **Ahrefs research:** collect keyword demand for the approved topic without silently changing its argument.
 16. **Semantic pruning:** collapse duplicate meanings and create a small `keywords-writing-set.csv` mapped to approved sections.
 17. **Copywriting brief:** decide title language, terminology, questions and exclusions.
-18. **Draft:** write only from the approved topic package and curated keyword brief; target about 10,000 public-body characters.
+18. **Draft:** write only from the approved topic package and curated keyword brief; target 10,000-20,000 public-body characters, set at Gate 1 by format; TL;DR under the H1 is mandatory.
 19. **Human editorial pass:** remove template rhythm, repetition, synthetic examples and generic product copy.
 20. **Publication package:** prepare metadata, answer block, takeaways, schema, FAQ and internal next links separately from the article body.
 21. **Decision log:** record material changes and unresolved publication checks.

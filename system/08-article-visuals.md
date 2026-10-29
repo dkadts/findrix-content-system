@@ -120,6 +120,26 @@ Use components and styles from the Findrix UI kit rather than approximating the 
 
 Do not copy a reference composition literally. Reuse its hierarchy and visual grammar.
 
+## Visualize the hard parts
+
+Every place where the text is hardest to follow gets a visual: a mechanism with several steps, a comparison of numbers, a distribution, a before-and-after. Find these places during the extraction pass and plan one image each. The three banners above are a minimum, not a limit.
+
+- Draw article images in Figma following the `findrix-design` skill. Start from the approved blocks in the design collection.
+- Little text inside an image: a heading that states the conclusion and the visual itself. No explanatory panels or paragraphs.
+- Put a one-line caption under every image: what to take from it, the source of its numbers, and "illustration" when it is not real data.
+
+## Product screenshots
+
+Every article must include at least two Findrix product screenshots in addition to the explanatory banners (rule set by Evgenia, 29 Oct 2026).
+
+- Show the module the text is talking about at that point, usually in the Findrix section or where a capability is first mentioned.
+- Use a real interface capture or a faithful recreation in Figma built from the live interface. A recreation is labelled as such in its footnote ("Recreated from the Findrix interface").
+- Crop to the part that carries the point: one panel, table or set of cards, not a whole screen.
+- Remove or anonymize client names, domains and any client data before publishing.
+- Only show features that are live in production according to the product canon.
+- Card titles or labels may be relabelled to match the article's own terms; say so in the footnote.
+- Screenshots do not count toward the three explanatory banners.
+
 ## Evidence and integrity
 
 - Use only claims, examples and numbers already approved in the draft.

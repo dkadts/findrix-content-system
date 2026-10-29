@@ -42,7 +42,7 @@ Definitions, market context and methodology may follow, but they cannot delay th
 
 ## Diagnostic action map
 
-For practical articles, prefer a diagnostic structure over a universal sequence. Build one action map before the section cards:
+For practical articles, prefer a diagnostic structure over a universal sequence. Research articles skip the action map: plan the mechanism or the evidence instead (steps, what is documented, what studies found, their limits). Build one action map before the section cards:
 
 | What the reader finds | What it means | What to do first | Exception or boundary |
 |---|---|---|---|
